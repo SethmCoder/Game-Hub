@@ -1,0 +1,179 @@
+import type {
+  BaseGameView,
+  GameAI,
+  GameAction,
+  GameEngine,
+  GameSlug,
+} from "@/lib/game-engine/types";
+
+import { engine as pokerEngine } from "./poker/engine";
+import { ai as pokerAI } from "./poker/ai";
+import { engine as goFishEngine } from "./go-fish/engine";
+import { ai as goFishAI } from "./go-fish/ai";
+import { engine as blackjackEngine } from "./blackjack/engine";
+import { ai as blackjackAI } from "./blackjack/ai";
+import { engine as crazyEightsEngine } from "./crazy-eights/engine";
+import { ai as crazyEightsAI } from "./crazy-eights/ai";
+import { engine as warEngine } from "./war/engine";
+import { ai as warAI } from "./war/ai";
+import { engine as rummyEngine } from "./rummy/engine";
+import { ai as rummyAI } from "./rummy/ai";
+import { engine as solitaireEngine } from "./solitaire/engine";
+import { ai as solitaireAI } from "./solitaire/ai";
+import { engine as heartsEngine } from "./hearts/engine";
+import { ai as heartsAI } from "./hearts/ai";
+import { engine as spadesEngine } from "./spades/engine";
+import { ai as spadesAI } from "./spades/ai";
+import { engine as baccaratEngine } from "./baccarat/engine";
+import { ai as baccaratAI } from "./baccarat/ai";
+import { engine as videoPokerEngine } from "./video-poker/engine";
+import { ai as videoPokerAI } from "./video-poker/ai";
+import { engine as mahjongEngine } from "./mahjong/engine";
+import { ai as mahjongAI } from "./mahjong/ai";
+import { engine as chessEngine } from "./chess/engine";
+import { ai as chessAI } from "./chess/ai";
+import { engine as checkersEngine } from "./checkers/engine";
+import { ai as checkersAI } from "./checkers/ai";
+import { engine as backgammonEngine } from "./backgammon/engine";
+import { ai as backgammonAI } from "./backgammon/ai";
+import { engine as connectFourEngine } from "./connect-four/engine";
+import { ai as connectFourAI } from "./connect-four/ai";
+import { engine as pinballEngine } from "./pinball/engine";
+import { ai as pinballAI } from "./pinball/ai";
+import { engine as breakoutEngine } from "./breakout/engine";
+import { ai as breakoutAI } from "./breakout/ai";
+import { engine as snakeEngine } from "./snake/engine";
+import { ai as snakeAI } from "./snake/ai";
+import { engine as pongEngine } from "./pong/engine";
+import { ai as pongAI } from "./pong/ai";
+import { engine as tetrisEngine } from "./tetris/engine";
+import { ai as tetrisAI } from "./tetris/ai";
+import { engine as asteroidsEngine } from "./asteroids/engine";
+import { ai as asteroidsAI } from "./asteroids/ai";
+import { engine as spaceInvadersEngine } from "./space-invaders/engine";
+import { ai as spaceInvadersAI } from "./space-invaders/ai";
+import { engine as pacMazeEngine } from "./pac-maze/engine";
+import { ai as pacMazeAI } from "./pac-maze/ai";
+import { engine as airHockeyEngine } from "./air-hockey/engine";
+import { ai as airHockeyAI } from "./air-hockey/ai";
+import { engine as skeeBallEngine } from "./skee-ball/engine";
+import { ai as skeeBallAI } from "./skee-ball/ai";
+import { engine as minesweeperEngine } from "./minesweeper/engine";
+import { ai as minesweeperAI } from "./minesweeper/ai";
+import { engine as othelloEngine } from "./othello/engine";
+import { ai as othelloAI } from "./othello/ai";
+import { engine as battleshipEngine } from "./battleship/engine";
+import { ai as battleshipAI } from "./battleship/ai";
+import { engine as mancalaEngine } from "./mancala/engine";
+import { ai as mancalaAI } from "./mancala/ai";
+import { engine as dominoesEngine } from "./dominoes/engine";
+import { ai as dominoesAI } from "./dominoes/ai";
+import { engine as gomokuEngine } from "./gomoku/engine";
+import { ai as gomokuAI } from "./gomoku/ai";
+import { engine as chineseCheckersEngine } from "./chinese-checkers/engine";
+import { ai as chineseCheckersAI } from "./chinese-checkers/ai";
+import { engine as yahtzeeEngine } from "./yahtzee/engine";
+import { ai as yahtzeeAI } from "./yahtzee/ai";
+import { engine as game2048Engine } from "./2048/engine";
+import { ai as game2048AI } from "./2048/ai";
+import { engine as wordGuessEngine } from "./word-guess/engine";
+import { ai as wordGuessAI } from "./word-guess/ai";
+import { engine as liarsDiceEngine } from "./liars-dice/engine";
+import { ai as liarsDiceAI } from "./liars-dice/ai";
+import { engine as billiardsEngine } from "./billiards/engine";
+import { ai as billiardsAI } from "./billiards/ai";
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export type AnyGameEngine = GameEngine<any, BaseGameView, GameAction, any>;
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export type AnyGameAI = GameAI<any, any>;
+
+export const GAME_ENGINES: Record<GameSlug, AnyGameEngine> = {
+  poker: pokerEngine as unknown as AnyGameEngine,
+  "go-fish": goFishEngine as unknown as AnyGameEngine,
+  blackjack: blackjackEngine as unknown as AnyGameEngine,
+  "crazy-eights": crazyEightsEngine as unknown as AnyGameEngine,
+  war: warEngine as unknown as AnyGameEngine,
+  rummy: rummyEngine as unknown as AnyGameEngine,
+  solitaire: solitaireEngine as unknown as AnyGameEngine,
+  hearts: heartsEngine as unknown as AnyGameEngine,
+  spades: spadesEngine as unknown as AnyGameEngine,
+  baccarat: baccaratEngine as unknown as AnyGameEngine,
+  "video-poker": videoPokerEngine as unknown as AnyGameEngine,
+  mahjong: mahjongEngine as unknown as AnyGameEngine,
+  chess: chessEngine as unknown as AnyGameEngine,
+  checkers: checkersEngine as unknown as AnyGameEngine,
+  backgammon: backgammonEngine as unknown as AnyGameEngine,
+  "connect-four": connectFourEngine as unknown as AnyGameEngine,
+  pinball: pinballEngine as unknown as AnyGameEngine,
+  breakout: breakoutEngine as unknown as AnyGameEngine,
+  snake: snakeEngine as unknown as AnyGameEngine,
+  pong: pongEngine as unknown as AnyGameEngine,
+  tetris: tetrisEngine as unknown as AnyGameEngine,
+  asteroids: asteroidsEngine as unknown as AnyGameEngine,
+  "space-invaders": spaceInvadersEngine as unknown as AnyGameEngine,
+  "pac-maze": pacMazeEngine as unknown as AnyGameEngine,
+  "air-hockey": airHockeyEngine as unknown as AnyGameEngine,
+  "skee-ball": skeeBallEngine as unknown as AnyGameEngine,
+  minesweeper: minesweeperEngine as unknown as AnyGameEngine,
+  othello: othelloEngine as unknown as AnyGameEngine,
+  battleship: battleshipEngine as unknown as AnyGameEngine,
+  mancala: mancalaEngine as unknown as AnyGameEngine,
+  dominoes: dominoesEngine as unknown as AnyGameEngine,
+  gomoku: gomokuEngine as unknown as AnyGameEngine,
+  "chinese-checkers": chineseCheckersEngine as unknown as AnyGameEngine,
+  yahtzee: yahtzeeEngine as unknown as AnyGameEngine,
+  "2048": game2048Engine as unknown as AnyGameEngine,
+  "word-guess": wordGuessEngine as unknown as AnyGameEngine,
+  "liars-dice": liarsDiceEngine as unknown as AnyGameEngine,
+  billiards: billiardsEngine as unknown as AnyGameEngine,
+};
+
+export const GAME_AIS: Record<GameSlug, AnyGameAI> = {
+  poker: pokerAI as AnyGameAI,
+  "go-fish": goFishAI as AnyGameAI,
+  blackjack: blackjackAI as AnyGameAI,
+  "crazy-eights": crazyEightsAI as AnyGameAI,
+  war: warAI as AnyGameAI,
+  rummy: rummyAI as AnyGameAI,
+  solitaire: solitaireAI as AnyGameAI,
+  hearts: heartsAI as AnyGameAI,
+  spades: spadesAI as AnyGameAI,
+  baccarat: baccaratAI as AnyGameAI,
+  "video-poker": videoPokerAI as AnyGameAI,
+  mahjong: mahjongAI as AnyGameAI,
+  chess: chessAI as AnyGameAI,
+  checkers: checkersAI as AnyGameAI,
+  backgammon: backgammonAI as AnyGameAI,
+  "connect-four": connectFourAI as AnyGameAI,
+  pinball: pinballAI as AnyGameAI,
+  breakout: breakoutAI as AnyGameAI,
+  snake: snakeAI as AnyGameAI,
+  pong: pongAI as AnyGameAI,
+  tetris: tetrisAI as AnyGameAI,
+  asteroids: asteroidsAI as AnyGameAI,
+  "space-invaders": spaceInvadersAI as AnyGameAI,
+  "pac-maze": pacMazeAI as AnyGameAI,
+  "air-hockey": airHockeyAI as AnyGameAI,
+  "skee-ball": skeeBallAI as AnyGameAI,
+  minesweeper: minesweeperAI as AnyGameAI,
+  othello: othelloAI as AnyGameAI,
+  battleship: battleshipAI as AnyGameAI,
+  mancala: mancalaAI as AnyGameAI,
+  dominoes: dominoesAI as AnyGameAI,
+  gomoku: gomokuAI as AnyGameAI,
+  "chinese-checkers": chineseCheckersAI as AnyGameAI,
+  yahtzee: yahtzeeAI as AnyGameAI,
+  "2048": game2048AI as AnyGameAI,
+  "word-guess": wordGuessAI as AnyGameAI,
+  "liars-dice": liarsDiceAI as AnyGameAI,
+  billiards: billiardsAI as AnyGameAI,
+};
+
+export function getGameEngine(slug: GameSlug): AnyGameEngine {
+  return GAME_ENGINES[slug];
+}
+
+export function getGameAI(slug: GameSlug): AnyGameAI {
+  return GAME_AIS[slug];
+}
