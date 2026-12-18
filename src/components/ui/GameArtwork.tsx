@@ -797,6 +797,29 @@ export function GameArtwork({ slug, className, compact = false }: GameArtworkPro
           </div>
         </div>
       )}
+
+      {slug === "sudoku" && (
+        <div className={cn("relative w-22 h-22 rounded-lg bg-[#101524] border-2 border-[#d9ab4e]/70 p-1 shadow-2xl grid grid-cols-3 gap-0.5", compact ? "scale-75" : "scale-100")}>
+          {[
+            { v: "5", cls: "bg-[#1b223a] text-[#f5f0e6]" },
+            { v: "3", cls: "bg-[#12172a] text-sky-300" },
+            { v: "", cls: "bg-[#12172a]" },
+            { v: "6", cls: "bg-[#12172a] text-sky-300" },
+            { v: "7", cls: "bg-[#d9ab4e]/30 text-amber-200 ring-1 ring-[#f0c975]" },
+            { v: "2", cls: "bg-[#1b223a] text-[#f5f0e6]" },
+            { v: "", cls: "bg-[#12172a]" },
+            { v: "9", cls: "bg-[#1b223a] text-[#f5f0e6]" },
+            { v: "8", cls: "bg-[#12172a] text-sky-300" },
+          ].map((cell, i) => (
+            <div
+              key={i}
+              className={cn("rounded-[3px] flex items-center justify-center font-mono text-xs font-bold leading-none", cell.cls)}
+            >
+              {cell.v}
+            </div>
+          ))}
+        </div>
+      )}
     </div>
   );
 }

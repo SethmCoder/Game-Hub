@@ -1707,6 +1707,48 @@ export const GAMES_META: readonly GameMeta[] = [
       aiNote: "Local AI evaluates cut angles, pocket clearance, and power control across Easy, Medium, and Hard.",
     },
   },
+  // ============================================================
+  // 39. SUDOKU
+  // ============================================================
+  {
+    slug: "sudoku",
+    name: "Sudoku",
+    shortName: "Sudoku",
+    tagline: "Classic 9×9 logic puzzles across 4 difficulties with unique solutions, notes & hints.",
+    description:
+      "A crisp, distraction-free Sudoku table generating fresh 9×9 puzzles guaranteed to have a single unique solution across Easy, Medium, Hard, and Expert. Jot pencil-mark notes, highlight matching digits, undo freely, grab up to 3 hints, and beat your personal best time.",
+    category: "casual",
+    tags: ["casual", "board"],
+    minPlayers: 1,
+    maxPlayers: 1,
+    defaultPlayers: 1,
+    estimatedMinutes: "5–20 min",
+    complexity: "Moderate",
+    modes: ["single"],
+    hasHiddenInfo: false,
+    isRealtimeArcade: true,
+    featured: true,
+    theme: {
+      accent: "#818cf8",
+      accentSoft: "rgba(129, 140, 248, 0.18)",
+      surfaceFrom: "#151b33",
+      surfaceTo: "#080b16",
+      border: "#4f46e5",
+      feltClass: "felt-sudoku",
+    },
+    rules: {
+      objective: "Fill every empty cell in the 9×9 grid with a digit from 1 to 9 without repeating any digit in a row, column, or 3×3 box.",
+      setup: "Each generated puzzle starts with a guaranteed uniquely solvable pattern of given clues (42 on Easy, 34 on Medium, 27 on Hard, 23 on Expert).",
+      gameplay: [
+        "Select any empty cell by clicking or using Arrow keys / WASD, then enter a digit 1–9 via keyboard or the on-screen number pad.",
+        "Toggle Notes mode (N) to add or remove pencil-mark candidates inside a cell; placing a correct digit automatically clears matching notes from its row, column, and 3×3 box.",
+        "Use Undo (Z), Erase (Backspace), or up to 3 Hints (H) if you get stuck.",
+        "Pause anytime (P) to stop the clock and conceal the board.",
+      ],
+      winning: "Complete all 81 cells cleanly before making 3 mistakes. Higher difficulties and faster times earn bigger scores and set your best time per difficulty.",
+      aiNote: "Solo puzzle game—no AI opponent needed. Every puzzle is verified by a backtracking solver to guarantee exactly one valid solution.",
+    },
+  },
 ];
 
 export const GAMES_BY_SLUG: Record<GameSlug, GameMeta> = Object.fromEntries(

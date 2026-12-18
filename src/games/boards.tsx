@@ -61,6 +61,7 @@ const BOARDS: Record<GameSlug, AnyBoard> = {
   "word-guess": dynamic(() => import("./word-guess/Board"), { loading: BoardFallback, ssr: false }) as AnyBoard,
   "liars-dice": dynamic(() => import("./liars-dice/Board"), { loading: BoardFallback, ssr: false }) as AnyBoard,
   billiards: dynamic(() => import("./billiards/Board"), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  sudoku: dynamic(() => import("./sudoku/Board"), { loading: BoardFallback, ssr: false }) as AnyBoard,
 };
 
 export function GameBoardRenderer(

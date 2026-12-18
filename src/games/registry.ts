@@ -82,6 +82,8 @@ import { engine as liarsDiceEngine } from "./liars-dice/engine";
 import { ai as liarsDiceAI } from "./liars-dice/ai";
 import { engine as billiardsEngine } from "./billiards/engine";
 import { ai as billiardsAI } from "./billiards/ai";
+import { engine as sudokuEngine } from "./sudoku/engine";
+import { ai as sudokuAI } from "./sudoku/ai";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export type AnyGameEngine = GameEngine<any, BaseGameView, GameAction, any>;
@@ -127,6 +129,7 @@ export const GAME_ENGINES: Record<GameSlug, AnyGameEngine> = {
   "word-guess": wordGuessEngine as unknown as AnyGameEngine,
   "liars-dice": liarsDiceEngine as unknown as AnyGameEngine,
   billiards: billiardsEngine as unknown as AnyGameEngine,
+  sudoku: sudokuEngine as unknown as AnyGameEngine,
 };
 
 export const GAME_AIS: Record<GameSlug, AnyGameAI> = {
@@ -168,6 +171,7 @@ export const GAME_AIS: Record<GameSlug, AnyGameAI> = {
   "word-guess": wordGuessAI as AnyGameAI,
   "liars-dice": liarsDiceAI as AnyGameAI,
   billiards: billiardsAI as AnyGameAI,
+  sudoku: sudokuAI as AnyGameAI,
 };
 
 export function getGameEngine(slug: GameSlug): AnyGameEngine {

@@ -36,7 +36,8 @@ export type GameSlug =
   | "2048"
   | "word-guess"
   | "liars-dice"
-  | "billiards";
+  | "billiards"
+  | "sudoku";
 
 export type GameCategory = "gambling" | "card" | "arcade" | "board" | "casual";
 export type GameMode = "single" | "local" | "private" | "public";

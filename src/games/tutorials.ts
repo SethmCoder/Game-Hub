@@ -1345,6 +1345,57 @@ export const GAME_TUTORIALS: Record<GameSlug, TutorialStep[]> = {
       tip: "Pocket the 8-ball before clearing your group—or scratch the cue ball on the 8-ball shot—and you immediately forfeit the rack.",
     },
   ],
+
+  sudoku: [
+    {
+      title: "One Rule: No Repeats 1–9",
+      body: "Fill every empty cell on the 9×9 grid so that every row, every column, and every bold-bordered 3×3 box contains each digit from 1 to 9 exactly once. Every generated puzzle has one unique solution.",
+      visual: {
+        kind: "grid",
+        cols: 3,
+        cells: [
+          { bg: "bg-[#1b223a] text-[#f5f0e6]", text: "5" },
+          { bg: "bg-[#12172a] text-sky-300", text: "3" },
+          { bg: "bg-[#1b223a] text-[#f5f0e6]", text: "4" },
+          { bg: "bg-[#12172a] text-sky-300", text: "6" },
+          { bg: "bg-[#d9ab4e]/30 text-amber-200", text: "7", ring: true },
+          { bg: "bg-[#1b223a] text-[#f5f0e6]", text: "2" },
+          { bg: "bg-[#1b223a] text-[#f5f0e6]", text: "1" },
+          { bg: "bg-[#12172a] text-sky-300", text: "9" },
+          { bg: "bg-[#1b223a] text-[#f5f0e6]", text: "8" },
+        ],
+        caption: "White digits are locked clues; blue digits are your entries.",
+      },
+    },
+    {
+      title: "Notes, Undo & Controls",
+      body: "Click or glide with Arrow / WASD keys, then press 1–9. Flip on Notes (N) to jot pencil marks—whenever you place a correct digit, matching notes automatically clear from that row, column, and box!",
+      visual: {
+        kind: "keys",
+        bindings: [
+          { keys: ["1–9"], action: "Place / Toggle Note" },
+          { keys: ["N"], action: "Notes Mode" },
+          { keys: ["H"], action: "Use Hint (3 max)" },
+          { keys: ["Z", "⌫"], action: "Undo / Erase" },
+          { keys: ["P"], action: "Pause & Hide Board" },
+        ],
+      },
+      tip: "Tap any placed digit to spotlight every matching copy across the entire grid.",
+    },
+    {
+      title: "4 Difficulties & Best Times",
+      body: "Choose Easy, Medium, Hard, or Expert. You get 3 mistakes per puzzle and 3 optional hints—solve quickly and cleanly for higher scores and a new personal best time.",
+      visual: {
+        kind: "scores",
+        rows: [
+          { label: "Easy", value: "42 clues • 1,000 base" },
+          { label: "Medium", value: "34 clues • 2,000 base" },
+          { label: "Hard", value: "27 clues • 3,500 base", highlight: true },
+          { label: "Expert", value: "23 clues • 5,000 base", highlight: true },
+        ],
+      },
+    },
+  ],
 };
 
 export function getGameTutorial(slug: GameSlug): TutorialStep[] {

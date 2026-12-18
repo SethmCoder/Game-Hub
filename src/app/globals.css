@@ -185,6 +185,10 @@ body {
   background:
     radial-gradient(ellipse at 50% 45%, rgba(20, 118, 84, 0.56) 0%, rgba(9, 54, 38, 0.95) 58%, rgba(4, 24, 17, 1) 100%);
 }
+.felt-sudoku {
+  background:
+    radial-gradient(ellipse at 50% 35%, rgba(56, 72, 128, 0.42) 0%, rgba(16, 21, 38, 0.96) 58%, rgba(8, 10, 18, 1) 100%);
+}
 
 /* Subtle noise grain overlay for felt realism */
 .felt-grain {
