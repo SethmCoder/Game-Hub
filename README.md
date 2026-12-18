@@ -79,7 +79,7 @@ CRON_SECRET=any-random-string
 2. Import the repository in [vercel.com](https://vercel.com).
 3. Add the environment variables from `.env.example` in Vercel **Project Settings → Environment Variables** (`NEXT_PUBLIC_SITE_URL` set to your `https://...vercel.app` URL).
 4. Deploy! `npm run build` automatically copies the Stockfish WASM bundle into `public/engines/stockfish/` and builds the Next.js app.
-5. `vercel.json` schedules a cleanup cron (`/api/rooms/cleanup`) every 6 hours to mark inactive waiting/playing rooms as `abandoned`.
+5. `vercel.json` schedules a daily cleanup cron (`/api/rooms/cleanup`) to mark inactive waiting/playing rooms as `abandoned`.
 
 ## Scripts & Testing
 
