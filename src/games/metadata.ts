@@ -1,5 +1,219 @@
 import type { GameMeta, GameSlug } from "@/lib/game-engine/types";
 
+interface VideoMetaSeed {
+  slug: GameSlug;
+  name: string;
+  tagline: string;
+  description: string;
+  objective: string;
+  controls: string[];
+  winning: string;
+  accent: string;
+  surfaceFrom: string;
+  surfaceTo: string;
+  minutes: string;
+  complexity: GameMeta["complexity"];
+  featured?: boolean;
+}
+
+const VIDEO_META_SEEDS: VideoMetaSeed[] = [
+  {
+    slug: "mesa-runner",
+    name: "Mesa Runner",
+    tagline: "An endless desert run with jumps, ducks, coins, and a day-to-night sky.",
+    description: "Guide a desert fox across sunlit mesas. Jump over cacti, duck beneath swooping birds, and collect coins while the pace quickens and night falls.",
+    objective: "Run as far as possible without hitting a cactus or bird.",
+    controls: ["Press Space, ↑, W, or tap to jump. Hold the jump for extra height.", "Hold ↓ or S to duck under birds flying at head height.", "Collect coins for bonus points."],
+    winning: "The run ends on a collision. Distance and coins determine your score.",
+    accent: "#fb923c", surfaceFrom: "#7c2d12", surfaceTo: "#1c1008", minutes: "1–5 min", complexity: "Casual", featured: true,
+  },
+  {
+    slug: "cloud-hopper",
+    name: "Cloud Hopper",
+    tagline: "Flap a little bird through gaps between green pipes.",
+    description: "A bright sky flight where every tap lifts your bird. Thread the openings between pipes as the gaps tighten and the pace increases.",
+    objective: "Pass through as many pipe gaps as possible.",
+    controls: ["Tap, click, or press Space, ↑, or W to flap upward.", "Gravity pulls the bird down between flaps.", "Avoid the pipes, the ground, and the top of the screen."],
+    winning: "Each pipe passed scores one point. Hitting a pipe or the ground ends the flight.",
+    accent: "#facc15", surfaceFrom: "#075985", surfaceTo: "#082f49", minutes: "1–4 min", complexity: "Casual", featured: true,
+  },
+  {
+    slug: "jetstream",
+    name: "Jetstream",
+    tagline: "Thrust through a neon skyline and slip between glowing barriers.",
+    description: "Pilot a jetpack flyer over a night city. Hold thrust to climb, release to drop, weave through tower openings, and gather coins.",
+    objective: "Fly as far as you can while keeping your three lives.",
+    controls: ["Hold Space, ↑, W, or the pointer to thrust upward.", "Release to descend.", "Pass through openings and collect coins. Contact with barriers costs a life."],
+    winning: "Score comes from distance, barriers passed, and coins. Losing all lives ends the run.",
+    accent: "#22d3ee", surfaceFrom: "#2e1065", surfaceTo: "#09051d", minutes: "2–6 min", complexity: "Casual",
+  },
+  {
+    slug: "river-crossing",
+    name: "River Crossing",
+    tagline: "Hop across busy roads and ride logs to five riverside homes.",
+    description: "Guide a frog through lanes of cars and trucks, then across a river on drifting logs and turtles. Fill every home before the timer runs out.",
+    objective: "Reach all five homes at the top of the river.",
+    controls: ["Move with the arrow keys, WASD, swipe, or the on-screen arrows.", "Dodge vehicles on the road.", "Stay on logs and turtles while crossing the water."],
+    winning: "Filling all homes advances to a faster level. The game ends when all lives are lost.",
+    accent: "#4ade80", surfaceFrom: "#14532d", surfaceTo: "#052e16", minutes: "3–8 min", complexity: "Casual",
+  },
+  {
+    slug: "tower-stack",
+    name: "Tower Stack",
+    tagline: "Drop sliding blocks and build the tallest tower you can.",
+    description: "Time each drop so the moving block lands on the tower. Overhanging pieces are sliced away, while perfect drops preserve the width and build a bonus streak.",
+    objective: "Stack as many blocks as possible.",
+    controls: ["Tap, click, or press Space to drop the moving block.", "Align it with the block underneath.", "Perfect alignment keeps the block wide and awards bonus points."],
+    winning: "A block that misses the tower completely ends the run. Height and perfect drops set the score.",
+    accent: "#a78bfa", surfaceFrom: "#312e81", surfaceTo: "#0f0a23", minutes: "1–5 min", complexity: "Casual",
+  },
+  {
+    slug: "bubble-pop",
+    name: "Bubble Pop",
+    tagline: "Aim, bounce, and pop clusters of matching bubbles.",
+    description: "Shoot colored bubbles into a hanging cluster. Match three or more of one color to pop them, and drop any bubbles left disconnected from the ceiling.",
+    objective: "Clear every bubble before the cluster reaches the danger line.",
+    controls: ["Aim with the pointer or ← and →.", "Click, tap, or press Space to shoot.", "Shots bounce off the side walls.", "Match at least three bubbles of the same color."],
+    winning: "Clearing the board advances to the next level. Bubbles crossing the danger line end the game.",
+    accent: "#f472b6", surfaceFrom: "#312e81", surfaceTo: "#0b1020", minutes: "3–10 min", complexity: "Casual",
+  },
+  {
+    slug: "ridge-glider",
+    name: "Ridge Glider",
+    tagline: "Soar between sunset cliffs and fly through golden rings.",
+    description: "Steer a hang glider through a mountain canyon at sunset. Rise and dive to follow the terrain, and pass through rings for bonus points.",
+    objective: "Glide as far as possible and collect rings.",
+    controls: ["Move the pointer up or down to steer toward that height.", "Or hold ↑ and ↓ to climb and dive.", "Fly through golden rings.", "Avoid the canyon floor and the overhanging cliff."],
+    winning: "Distance and rings determine the score. Touching the terrain ends the flight.",
+    accent: "#fbbf24", surfaceFrom: "#7c2d12", surfaceTo: "#1e1b4b", minutes: "1–5 min", complexity: "Casual",
+  },
+  {
+    slug: "moonfall",
+    name: "Moonfall",
+    tagline: "Balance thrust, rotation, and fuel to land on lunar pads.",
+    description: "Bring a lunar lander down onto marked pads. Rotate to control direction, manage limited fuel, and touch down slowly while upright.",
+    objective: "Complete safe landings across successive lunar landscapes.",
+    controls: ["Use ← and → to rotate.", "Hold ↑, Space, or the pointer to fire the thruster.", "Watch fuel, vertical speed, and horizontal speed.", "Land on a green pad slowly and close to upright."],
+    winning: "Safe landings score points multiplied by the pad value. Crashing costs a life.",
+    accent: "#cbd5e1", surfaceFrom: "#1e293b", surfaceTo: "#020617", minutes: "3–8 min", complexity: "Moderate",
+  },
+  {
+    slug: "neon-circuit",
+    name: "Neon Circuit",
+    tagline: "Race three laps around a glowing circuit against three rivals.",
+    description: "Drive a neon racer around a winding top-down circuit. Accelerate, steer through the bends, use boost arrows, and avoid collisions with rival cars.",
+    objective: "Finish three laps ahead of the rival cars.",
+    controls: ["Hold ↑, W, Space, or the pointer to accelerate.", "Steer with ← and → or A and D.", "Press ↓ or S to brake.", "Stay inside the track and drive over yellow boost arrows."],
+    winning: "Complete three laps. Faster finishes and higher positions earn more points.",
+    accent: "#22d3ee", surfaceFrom: "#10251c", surfaceTo: "#05070d", minutes: "2–5 min", complexity: "Moderate",
+  },
+  {
+    slug: "star-tunnel",
+    name: "Star Tunnel",
+    tagline: "Rotate around a neon tunnel and pass through each opening.",
+    description: "Fly through a deep, rotating tunnel of segmented walls. Circle the rim to align your ship with the glowing gap before each wall arrives.",
+    objective: "Pass through as many tunnel gates as possible.",
+    controls: ["Rotate with ← and → or A and D.", "Or hold and move the pointer around the tunnel.", "Move into the open, highlighted section of each approaching wall."],
+    winning: "Passing gates scores points. Hitting a wall costs a shield, and losing all shields ends the run.",
+    accent: "#c084fc", surfaceFrom: "#3b0764", surfaceTo: "#03020a", minutes: "1–5 min", complexity: "Casual",
+  },
+  {
+    slug: "slice-frenzy",
+    name: "Slice Frenzy",
+    tagline: "Swipe through flying fruit, chain combos, and avoid bombs.",
+    description: "Fruit arcs up from the bottom of a wooden board. Slice it with quick swipes, build combos, and keep your blade away from bombs.",
+    objective: "Slice as much fruit as possible during 90 seconds.",
+    controls: ["Press and drag across fruit to slice it.", "Slice several fruits in quick succession for combo points.", "Avoid slicing bombs.", "Fruit that falls without being sliced costs a life."],
+    winning: "Survive until the timer ends. Losing all three lives ends the round early.",
+    accent: "#fb7185", surfaceFrom: "#6b3a22", surfaceTo: "#2a160d", minutes: "2 min", complexity: "Casual",
+  },
+  {
+    slug: "spiral-drop",
+    name: "Spiral Drop",
+    tagline: "Spin a colorful tower so the ball falls through its gaps.",
+    description: "A ball bounces down a stack of circular platforms. Rotate the tower to line up gaps beneath the ball and steer clear of red danger tiles.",
+    objective: "Descend through as many floors as possible.",
+    controls: ["Rotate with ← and → or A and D.", "Or drag sideways to rotate the tower.", "Drop through gaps.", "Avoid red danger tiles unless Fever mode is active."],
+    winning: "Floors descended and danger tiles smashed during Fever increase the score. Landing on a danger tile ends the run.",
+    accent: "#ec4899", surfaceFrom: "#831843", surfaceTo: "#fce7f3", minutes: "1–5 min", complexity: "Casual",
+  },
+  {
+    slug: "platform-quest",
+    name: "Platform Quest",
+    tagline: "Run, jump, stomp, and reach the flag across three levels.",
+    description: "A side-scrolling platform adventure with coins, patrolling creatures, spikes, and gaps. Jump on enemies and carry your score to the flag.",
+    objective: "Reach the flag at the end of all three levels.",
+    controls: ["Move with ← and → or A and D.", "Jump with Space, ↑, or W. Hold the key to jump higher.", "Land on top of enemies to defeat them.", "Collect coins and avoid spikes and pits."],
+    winning: "Reach the final flag with lives remaining.",
+    accent: "#38bdf8", surfaceFrom: "#075985", surfaceTo: "#14532d", minutes: "4–10 min", complexity: "Moderate", featured: true,
+  },
+  {
+    slug: "cave-climber",
+    name: "Cave Climber",
+    tagline: "Bounce upward through a crystal cave on shifting ledges.",
+    description: "A cave explorer bounces from ledge to ledge. Steer between normal, moving, crumbling, and spring platforms while climbing higher and collecting gems.",
+    objective: "Climb as high as possible.",
+    controls: ["The climber jumps automatically after landing.", "Steer with ← and →, A and D, or hold the pointer to one side.", "Moving ledges slide, crumbling ledges break, and springs launch you higher.", "Wrap around the sides of the cave."],
+    winning: "Height and gems determine the score. Falling below the screen ends the climb.",
+    accent: "#2dd4bf", surfaceFrom: "#134e4a", surfaceTo: "#082f49", minutes: "2–6 min", complexity: "Casual",
+  },
+  {
+    slug: "frost-run",
+    name: "Frost Run",
+    tagline: "Ski down a snowy slope, dodge obstacles, and pass through gates.",
+    description: "Race downhill through falling snow. Carve left and right around trees, rocks, and snowmen, and pass between gate flags for bonus points.",
+    objective: "Ski as far as possible and pass through gates.",
+    controls: ["Steer with ← and → or A and D.", "Or hold the pointer and move it left or right.", "Avoid obstacles.", "Pass between red and blue gate flags."],
+    winning: "Distance and gates determine the score. Losing all three lives ends the run.",
+    accent: "#60a5fa", surfaceFrom: "#1e3a5f", surfaceTo: "#dbeafe", minutes: "1–5 min", complexity: "Casual",
+  },
+  {
+    slug: "garden-defense",
+    name: "Garden Defense",
+    tagline: "Build and upgrade towers to defend a garden through 15 waves.",
+    description: "Invaders march along a winding garden path toward your castle. Place archers, cannons, frost crystals, tesla coils, and snipers, upgrade them, and hold out through every wave, including bosses.",
+    objective: "Stop 15 waves of invaders before they exhaust your castle's lives.",
+    controls: ["Select a tower from the side panel or press 1–5, then click open grass to build it.", "Click a placed tower to see its range, upgrade it, or sell it.", "Start the next wave early with the Start button or Space.", "Use the speed button to run waves at double speed."],
+    winning: "Clear all 15 waves while keeping at least one life.",
+    accent: "#4ade80", surfaceFrom: "#14532d", surfaceTo: "#0d1017", minutes: "10–20 min", complexity: "Strategic", featured: true,
+  },
+];
+
+const VIDEO_GAME_META: GameMeta[] = VIDEO_META_SEEDS.map((seed) => ({
+  slug: seed.slug,
+  name: seed.name,
+  shortName: seed.name,
+  tagline: seed.tagline,
+  description: seed.description,
+  category: "video",
+  tags: ["video"],
+  minPlayers: 1,
+  maxPlayers: 1,
+  defaultPlayers: 1,
+  estimatedMinutes: seed.minutes,
+  complexity: seed.complexity,
+  modes: ["single"],
+  hasHiddenInfo: false,
+  isRealtimeArcade: true,
+  featured: seed.featured ?? false,
+  theme: {
+    accent: seed.accent,
+    accentSoft: `${seed.accent}2e`,
+    surfaceFrom: seed.surfaceFrom,
+    surfaceTo: seed.surfaceTo,
+    border: seed.accent,
+    feltClass: `felt-video-${seed.slug}`,
+  },
+  rules: {
+    objective: seed.objective,
+    setup: "Press the start control to begin. Your best score is saved on this device.",
+    gameplay: [...seed.controls, "Press P to pause or resume."],
+    winning: seed.winning,
+    aiNote: "Solo video game with local real-time play.",
+  },
+}));
+
+
 export const GAMES_META: readonly GameMeta[] = [
   {
     slug: "poker",
@@ -1749,6 +1963,7 @@ export const GAMES_META: readonly GameMeta[] = [
       aiNote: "Solo puzzle game—no AI opponent needed. Every puzzle is verified by a backtracking solver to guarantee exactly one valid solution.",
     },
   },
+  ...VIDEO_GAME_META,
 ];
 
 export const GAMES_BY_SLUG: Record<GameSlug, GameMeta> = Object.fromEntries(

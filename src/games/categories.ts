@@ -43,6 +43,14 @@ export const CATEGORY_LIST: readonly CategoryInfo[] = [
     accentColor: "#6ee7b7",
   },
   {
+    id: "video",
+    label: "Video Games",
+    shortLabel: "Video Games",
+    description: "Original action games made for Parlor — runners, flyers, platformers, racers, and tower defense.",
+    badgeClass: "bg-orange-500/18 text-orange-200 border-orange-400/30",
+    accentColor: "#fb923c",
+  },
+  {
     id: "casual",
     label: "Casual & Quick",
     shortLabel: "Casual",

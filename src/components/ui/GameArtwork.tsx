@@ -798,6 +798,8 @@ export function GameArtwork({ slug, className, compact = false }: GameArtworkPro
         </div>
       )}
 
+      <VideoArtwork slug={slug} compact={compact} />
+
       {slug === "sudoku" && (
         <div className={cn("relative w-22 h-22 rounded-lg bg-[#101524] border-2 border-[#d9ab4e]/70 p-1 shadow-2xl grid grid-cols-3 gap-0.5", compact ? "scale-75" : "scale-100")}>
           {[
@@ -822,4 +824,216 @@ export function GameArtwork({ slug, className, compact = false }: GameArtworkPro
       )}
     </div>
   );
+}
+
+function VideoArtwork({ slug, compact }: { slug: GameSlug; compact: boolean }) {
+  const scale = compact ? "scale-75" : "scale-100";
+  const wrap = cn("relative flex items-center justify-center", scale);
+
+  if (slug === "mesa-runner") {
+    return (
+      <div className={cn(wrap, "w-32 h-20")}>
+        <div className="absolute bottom-2 inset-x-0 h-1 bg-amber-200/70" />
+        <div className="absolute left-5 bottom-3 w-9 h-10 rounded-t-full bg-orange-400 border-2 border-orange-700">
+          <div className="absolute -top-2 left-1 w-2 h-4 rounded-full bg-orange-400 -rotate-12" />
+          <div className="absolute -top-2 right-1 w-2 h-4 rounded-full bg-orange-400 rotate-12" />
+          <div className="absolute top-3 left-2 w-1.5 h-1.5 rounded-full bg-slate-900" />
+          <div className="absolute top-6 -left-1 right-0 h-1.5 bg-teal-400" />
+        </div>
+        <div className="absolute right-6 bottom-3 flex items-end gap-1">
+          <div className="w-3 h-9 rounded-full bg-green-600" />
+          <div className="w-3 h-12 rounded-full bg-green-700" />
+        </div>
+        <div className="absolute right-14 top-3 w-4 h-4 rounded-full bg-yellow-300 shadow-[0_0_8px_#fde047]" />
+      </div>
+    );
+  }
+  if (slug === "cloud-hopper") {
+    return (
+      <div className={cn(wrap, "w-32 h-20")}>
+        <div className="absolute left-1 top-0 w-6 h-8 bg-green-500 border-2 border-green-800 rounded-b" />
+        <div className="absolute right-1 bottom-0 w-6 h-9 bg-green-500 border-2 border-green-800 rounded-t" />
+        <div className="w-10 h-8 rounded-full bg-yellow-300 border-2 border-amber-700 relative -rotate-12">
+          <div className="absolute right-1 top-1 w-3 h-3 rounded-full bg-white">
+            <div className="absolute right-0 top-1 w-1.5 h-1.5 rounded-full bg-black" />
+          </div>
+          <div className="absolute -right-3 top-3 w-0 h-0 border-y-[4px] border-y-transparent border-l-[10px] border-l-orange-500" />
+        </div>
+      </div>
+    );
+  }
+  if (slug === "jetstream") {
+    return (
+      <div className={cn(wrap, "w-28 h-20")}>
+        <div className="absolute left-3 top-1 bottom-8 w-5 rounded bg-slate-500" />
+        <div className="absolute right-3 top-10 bottom-1 w-5 rounded bg-rose-500" />
+        <div className="w-10 h-9 rounded-xl bg-sky-300 border-2 border-sky-700 relative">
+          <div className="absolute right-1 top-1 w-4 h-3 rounded bg-slate-900" />
+          <div className="absolute -left-3 top-1 w-3 h-7 rounded bg-slate-400" />
+          <div className="absolute -left-2 top-9 w-2 h-5 bg-orange-400 rounded-b-full" />
+        </div>
+      </div>
+    );
+  }
+  if (slug === "river-crossing") {
+    return (
+      <div className={cn(wrap, "flex-col gap-1 w-28")}>
+        <div className="w-24 h-4 rounded-full bg-amber-800" />
+        <div className="relative w-10 h-9 rounded-full bg-green-500 border-2 border-green-800">
+          <div className="absolute -top-1 left-1 w-3 h-3 rounded-full bg-white border border-green-900" />
+          <div className="absolute -top-1 right-1 w-3 h-3 rounded-full bg-white border border-green-900" />
+        </div>
+        <div className="w-12 h-4 rounded bg-red-500" />
+      </div>
+    );
+  }
+  if (slug === "tower-stack") {
+    return (
+      <div className={cn(wrap, "flex-col-reverse gap-0.5")}>
+        {["bg-cyan-400 w-20", "bg-sky-400 w-16", "bg-indigo-400 w-14", "bg-violet-400 w-11", "bg-fuchsia-400 w-12 translate-x-5"].map((c) => (
+          <div key={c} className={cn("h-3.5 rounded-sm shadow", c)} />
+        ))}
+      </div>
+    );
+  }
+  if (slug === "bubble-pop") {
+    const colors = ["bg-red-500", "bg-blue-500", "bg-green-500", "bg-yellow-400", "bg-purple-500", "bg-orange-500", "bg-red-500"];
+    return (
+      <div className={cn(wrap, "grid grid-cols-4 gap-0.5")}>
+        {colors.map((c, i) => (
+          <div key={i} className={cn("w-5 h-5 rounded-full shadow-inner ring-1 ring-white/40", c, i > 3 && "ml-2")} />
+        ))}
+      </div>
+    );
+  }
+  if (slug === "ridge-glider") {
+    return (
+      <div className={cn(wrap, "w-28 h-20")}>
+        <div className="absolute bottom-0 inset-x-0 h-6 bg-lime-800 rounded-t-[50%]" />
+        <div className="absolute right-3 top-2 w-5 h-12 rounded-full border-4 border-yellow-300" />
+        <div className="relative -rotate-6">
+          <div className="w-20 h-3 rounded-full bg-gradient-to-r from-red-500 via-amber-300 to-red-500" />
+          <div className="mx-auto w-3 h-3 rounded-full bg-blue-600" />
+        </div>
+      </div>
+    );
+  }
+  if (slug === "moonfall") {
+    return (
+      <div className={cn(wrap, "flex-col w-24")}>
+        <div className="relative w-9 h-10 bg-slate-200 rounded-t-full border border-slate-500">
+          <div className="absolute top-3 left-3 w-3 h-3 rounded-full bg-sky-400" />
+          <div className="absolute -bottom-3 left-0 w-1 h-4 bg-slate-300 -rotate-12" />
+          <div className="absolute -bottom-3 right-0 w-1 h-4 bg-slate-300 rotate-12" />
+        </div>
+        <div className="w-3 h-5 bg-gradient-to-b from-yellow-300 to-orange-500 rounded-b-full" />
+        <div className="mt-2 w-16 h-1.5 bg-green-400 shadow-[0_0_8px_#4ade80]" />
+      </div>
+    );
+  }
+  if (slug === "neon-circuit") {
+    return (
+      <div className={cn(wrap, "w-28 h-20 rounded-[50%] border-[10px] border-slate-700 shadow-[0_0_0_2px_#22d3ee,inset_0_0_0_2px_#e879f9]")}>
+        <div className="absolute -top-4 w-8 h-4 rounded bg-sky-400 shadow-[0_0_8px_#38bdf8]" />
+        <div className="absolute bottom-0 right-2 w-8 h-4 rounded bg-rose-500" />
+      </div>
+    );
+  }
+  if (slug === "star-tunnel") {
+    return (
+      <div className={cn(wrap, "w-20 h-20")}>
+        {[20, 15, 10, 5].map((size, i) => (
+          <div
+            key={size}
+            className="absolute rounded-full border-4 border-purple-400"
+            style={{ width: size * 4, height: size * 3.4, opacity: 0.35 + i * 0.2, borderStyle: i % 2 ? "dashed" : "solid" }}
+          />
+        ))}
+        <div className="absolute bottom-0 w-0 h-0 border-x-[7px] border-x-transparent border-b-[14px] border-b-cyan-200" />
+      </div>
+    );
+  }
+  if (slug === "slice-frenzy") {
+    return (
+      <div className={cn(wrap, "w-28 h-20")}>
+        <div className="absolute left-3 top-3 w-10 h-10 rounded-full bg-green-600 border-4 border-green-800 overflow-hidden">
+          <div className="absolute inset-1 rounded-full bg-rose-400" />
+        </div>
+        <div className="absolute right-4 bottom-2 w-9 h-9 rounded-full bg-orange-500" />
+        <div className="absolute inset-x-2 top-1/2 h-1 bg-white rotate-[-25deg] shadow-[0_0_8px_#7dd3fc]" />
+        <div className="absolute right-2 top-1 w-7 h-7 rounded-full bg-slate-900 text-red-400 text-xs font-black flex items-center justify-center">!</div>
+      </div>
+    );
+  }
+  if (slug === "spiral-drop") {
+    return (
+      <div className={cn(wrap, "flex-col gap-2")}>
+        <div className="w-4 h-4 rounded-full bg-cyan-300 shadow-[0_0_8px_#67e8f9] z-10" />
+        {["border-pink-400", "border-violet-400", "border-red-500", "border-sky-400"].map((c, i) => (
+          <div key={c} className={cn("-mt-3 w-20 h-6 rounded-[50%] border-[6px] bg-pink-900/40", c, i === 1 && "border-l-transparent")} />
+        ))}
+        <div className="absolute top-3 bottom-0 w-2 bg-pink-700" />
+      </div>
+    );
+  }
+  if (slug === "platform-quest") {
+    return (
+      <div className={cn(wrap, "w-28 h-20")}>
+        <div className="absolute bottom-1 inset-x-0 h-4 bg-amber-800 border-t-4 border-green-400" />
+        <div className="absolute left-4 bottom-5 w-5 h-7">
+          <div className="w-5 h-3 rounded-t-full bg-red-600" />
+          <div className="w-5 h-4 bg-blue-600" />
+        </div>
+        <div className="absolute left-14 bottom-10 w-12 h-3 bg-amber-600" />
+        <div className="absolute right-3 bottom-5 w-1 h-12 bg-slate-200" />
+        <div className="absolute right-4 top-3 w-6 h-4 bg-green-500" style={{ clipPath: "polygon(0 0, 100% 50%, 0 100%)" }} />
+        <div className="absolute left-16 top-3 w-3 h-3 rounded-full bg-yellow-300" />
+      </div>
+    );
+  }
+  if (slug === "cave-climber") {
+    return (
+      <div className={cn(wrap, "w-24 h-20")}>
+        <div className="absolute left-0 inset-y-0 w-3 bg-stone-900" />
+        <div className="absolute right-0 inset-y-0 w-3 bg-stone-900" />
+        <div className="absolute bottom-2 left-5 w-12 h-2 rounded bg-green-400" />
+        <div className="absolute top-7 right-5 w-10 h-2 rounded bg-blue-400" />
+        <div className="absolute top-2 left-8 w-4 h-4 rotate-45 bg-cyan-300 shadow-[0_0_8px_#22d3ee]" />
+        <div className="relative w-7 h-7 rounded-full bg-amber-400 border-t-4 border-red-500" />
+      </div>
+    );
+  }
+  if (slug === "frost-run") {
+    return (
+      <div className={cn(wrap, "w-28 h-20")}>
+        <div className="absolute left-2 bottom-2 w-0 h-0 border-x-[14px] border-x-transparent border-b-[34px] border-b-green-700" />
+        <div className="absolute left-4 bottom-[30px] w-0 h-0 border-x-[9px] border-x-transparent border-b-[14px] border-b-white" />
+        <div className="relative flex flex-col items-center">
+          <div className="w-5 h-5 rounded-full bg-sky-500 border-b-4 border-slate-900" />
+          <div className="w-6 h-7 rounded-lg bg-rose-600" />
+          <div className="flex gap-1"><div className="w-1 h-6 bg-slate-800" /><div className="w-1 h-6 bg-slate-800" /></div>
+        </div>
+        <div className="absolute right-3 bottom-3 w-1 h-10 bg-slate-600" />
+        <div className="absolute right-4 top-5 w-5 h-4 bg-blue-600" />
+      </div>
+    );
+  }
+  if (slug === "garden-defense") {
+    return (
+      <div className={cn(wrap, "w-32 h-20 rounded-lg overflow-hidden bg-green-700 border border-green-900")}>
+        <div className="absolute left-0 top-4 w-20 h-5 bg-amber-700" />
+        <div className="absolute left-[60px] top-4 w-5 h-14 bg-amber-700" />
+        <div className="absolute left-[60px] bottom-1 w-16 h-5 bg-amber-700" />
+        <div className="absolute left-5 bottom-3 w-7 h-7 rounded-full bg-stone-300 border-2 border-stone-600 flex items-center justify-center">
+          <div className="w-3 h-3 rounded-full bg-green-600" />
+        </div>
+        <div className="absolute right-3 top-2 w-7 h-7 rounded-full bg-stone-300 border-2 border-stone-600 flex items-center justify-center">
+          <div className="w-3 h-3 rotate-45 bg-sky-300" />
+        </div>
+        <div className="absolute left-2 top-[15px] w-3 h-3 rounded-full bg-lime-400" />
+        <div className="absolute right-1 bottom-1 w-6 h-7 bg-slate-300 border border-slate-600" />
+      </div>
+    );
+  }
+  return null;
 }

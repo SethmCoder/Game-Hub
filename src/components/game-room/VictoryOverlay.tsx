@@ -59,7 +59,9 @@ export function VictoryOverlay({
             <h2 className="font-display text-3xl font-semibold text-[#f5f0e6]">
               {result.isDraw
                 ? "It's a Draw"
-                : winners.length === 1
+                : players.length === 1
+                  ? "Run Complete"
+                  : winners.length === 1
                   ? `${winners[0].name} Wins`
                   : "Game Over"}
             </h2>
@@ -84,7 +86,7 @@ export function VictoryOverlay({
                           <span className="text-sm font-medium text-[#f5f0e6] truncate">
                             {p.name}
                           </span>
-                          {isWinner && !result.isDraw && (
+                          {isWinner && !result.isDraw && players.length > 1 && (
                             <span className="text-[10px] uppercase tracking-wider px-1.5 py-0.5 rounded bg-[#d9ab4e]/20 text-[#f1ca72] font-semibold">
                               Winner
                             </span>

@@ -190,6 +190,72 @@ body {
     radial-gradient(ellipse at 50% 35%, rgba(56, 72, 128, 0.42) 0%, rgba(16, 21, 38, 0.96) 58%, rgba(8, 10, 18, 1) 100%);
 }
 
+
+.felt-video-mesa-runner {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(194, 101, 38, 0.48) 0%, rgba(44, 20, 8, 0.96) 58%, rgba(6, 7, 12, 1) 100%);
+}
+.felt-video-cloud-hopper {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(14, 116, 144, 0.48) 0%, rgba(8, 47, 73, 0.96) 58%, rgba(6, 7, 12, 1) 100%);
+}
+.felt-video-jetstream {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(76, 29, 149, 0.48) 0%, rgba(9, 5, 29, 0.96) 58%, rgba(6, 7, 12, 1) 100%);
+}
+.felt-video-river-crossing {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(22, 101, 52, 0.48) 0%, rgba(5, 46, 22, 0.96) 58%, rgba(6, 7, 12, 1) 100%);
+}
+.felt-video-tower-stack {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(67, 56, 202, 0.48) 0%, rgba(15, 10, 35, 0.96) 58%, rgba(6, 7, 12, 1) 100%);
+}
+.felt-video-bubble-pop {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(157, 23, 77, 0.48) 0%, rgba(11, 16, 32, 0.96) 58%, rgba(6, 7, 12, 1) 100%);
+}
+.felt-video-ridge-glider {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(180, 83, 9, 0.48) 0%, rgba(30, 27, 75, 0.96) 58%, rgba(6, 7, 12, 1) 100%);
+}
+.felt-video-moonfall {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(51, 65, 85, 0.48) 0%, rgba(2, 6, 23, 0.96) 58%, rgba(6, 7, 12, 1) 100%);
+}
+.felt-video-neon-circuit {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(16, 80, 90, 0.48) 0%, rgba(5, 7, 13, 0.96) 58%, rgba(6, 7, 12, 1) 100%);
+}
+.felt-video-star-tunnel {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(88, 28, 135, 0.48) 0%, rgba(3, 2, 10, 0.96) 58%, rgba(6, 7, 12, 1) 100%);
+}
+.felt-video-slice-frenzy {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(120, 63, 34, 0.48) 0%, rgba(42, 22, 13, 0.96) 58%, rgba(6, 7, 12, 1) 100%);
+}
+.felt-video-spiral-drop {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(157, 23, 77, 0.48) 0%, rgba(40, 10, 30, 0.96) 58%, rgba(6, 7, 12, 1) 100%);
+}
+.felt-video-platform-quest {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(3, 105, 161, 0.48) 0%, rgba(20, 83, 45, 0.96) 58%, rgba(6, 7, 12, 1) 100%);
+}
+.felt-video-cave-climber {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(17, 94, 89, 0.48) 0%, rgba(8, 47, 73, 0.96) 58%, rgba(6, 7, 12, 1) 100%);
+}
+.felt-video-frost-run {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(30, 64, 120, 0.48) 0%, rgba(15, 23, 42, 0.96) 58%, rgba(6, 7, 12, 1) 100%);
+}
+.felt-video-garden-defense {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(22, 101, 52, 0.48) 0%, rgba(13, 16, 23, 0.96) 58%, rgba(6, 7, 12, 1) 100%);
+}
+
 /* Subtle noise grain overlay for felt realism */
 .felt-grain {
   background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);

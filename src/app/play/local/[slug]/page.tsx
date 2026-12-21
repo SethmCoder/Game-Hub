@@ -421,7 +421,9 @@ function LocalGameContent() {
       modeLabel={
         mode === "single"
           ? meta.maxPlayers === 1
-            ? meta.isRealtimeArcade
+            ? meta.category === "video"
+              ? "Video Game"
+              : meta.isRealtimeArcade
               ? "Arcade"
               : "Solo"
             : `vs AI • ${difficulty}`

@@ -1396,7 +1396,90 @@ export const GAME_TUTORIALS: Record<GameSlug, TutorialStep[]> = {
       },
     },
   ],
+
+  "mesa-runner": videoTutorial("Space / ↑ / Tap", "Jump", "↓", "Duck", "Jump over cacti and duck under birds that fly high. Hold jump to leap higher.", "Coins add bonus points, and the desert speeds up as you run."),
+  "cloud-hopper": videoTutorial("Space / Tap", "Flap", "↑", "Flap", "Each flap lifts the bird. Time flaps to pass through the gap in each pair of pipes.", "The gaps narrow as your score grows."),
+  jetstream: videoTutorial("Hold Space / Pointer", "Thrust up", "Release", "Descend", "Hold to climb and release to fall. Steer through the openings between barriers.", "You have three lives. Coins add points."),
+  "river-crossing": videoTutorial("Arrow keys", "Hop", "Swipe", "Hop", "Cross the road by dodging cars, then ride logs and turtles across the river.", "Fill all five homes to reach the next level."),
+  "tower-stack": videoTutorial("Space / Tap", "Drop block", "Click", "Drop block", "Drop the moving block when it lines up with the tower. Parts that hang over the edge fall away.", "A perfect drop keeps the tower wide."),
+  "bubble-pop": videoTutorial("Pointer / ← →", "Aim", "Click / Space", "Shoot", "Shoot bubbles so that three or more of the same color touch.", "Bubbles disconnected from the top fall away for extra points."),
+  "ridge-glider": videoTutorial("Pointer", "Steer height", "↑ / ↓", "Climb / Dive", "Guide the glider between the canyon floor and ceiling.", "Fly through golden rings for bonus points."),
+  moonfall: videoTutorial("← →", "Rotate", "Hold ↑ / Space", "Thrust", "Control the lander's angle and descent speed while watching fuel.", "Land slowly and upright on a green pad."),
+  "neon-circuit": videoTutorial("Hold ↑", "Accelerate", "← →", "Steer", "Race around the circuit for three laps against rival cars.", "Stay on the road and cross yellow arrows for a speed boost."),
+  "star-tunnel": videoTutorial("← →", "Rotate", "Drag pointer", "Rotate", "Move around the tunnel wall to line up with the open gap.", "Passing through gaps scores points. Hitting walls costs shields."),
+  "slice-frenzy": videoTutorial("Drag", "Slice", "Swipe", "Slice", "Drag across flying fruit to slice it.", "Avoid bombs, and slice fruit before it falls."),
+  "spiral-drop": videoTutorial("← →", "Rotate tower", "Drag sideways", "Rotate tower", "Rotate the tower so a gap sits beneath the falling ball.", "Red tiles end the run unless Fever mode is active."),
+  "platform-quest": videoTutorial("← →", "Move", "Space / ↑", "Jump", "Jump across platforms and onto enemies to defeat them.", "Collect coins, avoid spikes, and reach the flag."),
+  "cave-climber": videoTutorial("← →", "Steer", "Pointer", "Steer", "The climber bounces on every ledge. Steer to land on the next ledge.", "Watch for moving and crumbling ledges, and use springs for big jumps."),
+  "frost-run": videoTutorial("← →", "Steer", "Pointer", "Steer", "Ski downhill and steer around trees, rocks, and snowmen.", "Pass through gates for bonus points."),
+  "garden-defense": [
+    {
+      title: "Build Towers Beside the Path",
+      body: "Choose a tower in the right panel, then click a grass tile beside the path. Invaders follow the dirt path toward the castle. Towers attack enemies within their range.",
+      visual: {
+        kind: "scores",
+        rows: [
+          { label: "Archer", value: "70 gold • fast shots" },
+          { label: "Cannon", value: "120 gold • splash" },
+          { label: "Frost", value: "90 gold • slows", highlight: true },
+          { label: "Tesla", value: "150 gold • chains" },
+          { label: "Sniper", value: "160 gold • long range", highlight: true },
+        ],
+      },
+    },
+    {
+      title: "Upgrade, Earn Gold & Survive 15 Waves",
+      body: "Defeated invaders drop gold. Click a tower to upgrade it up to level 3 or sell it. Start waves early for a quicker pace, and keep the castle's lives above zero through all 15 waves.",
+      visual: {
+        kind: "flow",
+        nodes: [
+          { title: "Build", sub: "Place towers" },
+          { title: "Defend", sub: "Clear the wave" },
+          { title: "Earn Gold", sub: "Defeat invaders" },
+          { title: "Upgrade", sub: "Strengthen towers" },
+        ],
+      },
+      tip: "Frost towers slow enemies so your damage towers have more time to hit them. Bosses arrive every fifth wave.",
+    },
+  ],
 };
+
+function videoTutorial(
+  keyA: string,
+  actionA: string,
+  keyB: string,
+  actionB: string,
+  body: string,
+  tip: string
+): TutorialStep[] {
+  return [
+    {
+      title: "Controls",
+      body,
+      visual: {
+        kind: "keys",
+        bindings: [
+          { keys: [keyA], action: actionA },
+          { keys: [keyB], action: actionB },
+          { keys: ["P"], action: "Pause" },
+        ],
+      },
+    },
+    {
+      title: "Scoring & Survival",
+      body: tip,
+      tip: "Your best score is saved on this device. Use Restart or Play again to start a new run.",
+      visual: {
+        kind: "flow",
+        nodes: [
+          { title: "Start", sub: "Click or Space" },
+          { title: "Play", sub: actionA },
+          { title: "Score", sub: "Beat your best" },
+        ],
+      },
+    },
+  ];
+}
 
 export function getGameTutorial(slug: GameSlug): TutorialStep[] {
   return GAME_TUTORIALS[slug] ?? [];

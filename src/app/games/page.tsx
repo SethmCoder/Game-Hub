@@ -35,6 +35,7 @@ function LibraryContent() {
       arcade: 0,
       board: 0,
       casual: 0,
+      video: 0,
     };
     for (const g of GAMES_META) {
       for (const t of g.tags) map[t] += 1;

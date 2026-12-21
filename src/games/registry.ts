@@ -84,13 +84,41 @@ import { engine as billiardsEngine } from "./billiards/engine";
 import { ai as billiardsAI } from "./billiards/ai";
 import { engine as sudokuEngine } from "./sudoku/engine";
 import { ai as sudokuAI } from "./sudoku/ai";
+import { createArcadeEngine, arcadeStubAI } from "@/lib/game-engine/arcade";
+
+const VIDEO_GAMES: [GameSlug, string][] = [
+  ["mesa-runner", "Jump and duck through the desert"],
+  ["cloud-hopper", "Flap through the gaps"],
+  ["jetstream", "Hold to thrust through the skyline"],
+  ["river-crossing", "Hop across traffic and the river"],
+  ["tower-stack", "Stack the moving blocks"],
+  ["bubble-pop", "Match three or more bubbles"],
+  ["ridge-glider", "Glide through the mountain rings"],
+  ["moonfall", "Land gently on the pads"],
+  ["neon-circuit", "Race three laps"],
+  ["star-tunnel", "Fly through the tunnel gaps"],
+  ["slice-frenzy", "Swipe to slice fruit"],
+  ["spiral-drop", "Rotate the tower and drop"],
+  ["platform-quest", "Jump to the flag"],
+  ["cave-climber", "Bounce up the cave"],
+  ["frost-run", "Ski downhill and dodge obstacles"],
+  ["garden-defense", "Build towers and defend the garden"],
+];
+
+const videoEngines = Object.fromEntries(
+  VIDEO_GAMES.map(([slug, text]) => [slug, createArcadeEngine(slug, text)])
+) as Record<string, AnyGameEngine>;
+
+const videoAIs = Object.fromEntries(
+  VIDEO_GAMES.map(([slug]) => [slug, arcadeStubAI])
+) as Record<string, AnyGameAI>;
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export type AnyGameEngine = GameEngine<any, BaseGameView, GameAction, any>;
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export type AnyGameAI = GameAI<any, any>;
 
-export const GAME_ENGINES: Record<GameSlug, AnyGameEngine> = {
+export const GAME_ENGINES = {
   poker: pokerEngine as unknown as AnyGameEngine,
   "go-fish": goFishEngine as unknown as AnyGameEngine,
   blackjack: blackjackEngine as unknown as AnyGameEngine,
@@ -130,9 +158,10 @@ export const GAME_ENGINES: Record<GameSlug, AnyGameEngine> = {
   "liars-dice": liarsDiceEngine as unknown as AnyGameEngine,
   billiards: billiardsEngine as unknown as AnyGameEngine,
   sudoku: sudokuEngine as unknown as AnyGameEngine,
-};
+  ...videoEngines,
+} as Record<GameSlug, AnyGameEngine>;
 
-export const GAME_AIS: Record<GameSlug, AnyGameAI> = {
+export const GAME_AIS = {
   poker: pokerAI as AnyGameAI,
   "go-fish": goFishAI as AnyGameAI,
   blackjack: blackjackAI as AnyGameAI,
@@ -172,7 +201,8 @@ export const GAME_AIS: Record<GameSlug, AnyGameAI> = {
   "liars-dice": liarsDiceAI as AnyGameAI,
   billiards: billiardsAI as AnyGameAI,
   sudoku: sudokuAI as AnyGameAI,
-};
+  ...videoAIs,
+} as Record<GameSlug, AnyGameAI>;
 
 export function getGameEngine(slug: GameSlug): AnyGameEngine {
   return GAME_ENGINES[slug];

@@ -62,6 +62,22 @@ const BOARDS: Record<GameSlug, AnyBoard> = {
   "liars-dice": dynamic(() => import("./liars-dice/Board"), { loading: BoardFallback, ssr: false }) as AnyBoard,
   billiards: dynamic(() => import("./billiards/Board"), { loading: BoardFallback, ssr: false }) as AnyBoard,
   sudoku: dynamic(() => import("./sudoku/Board"), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  "mesa-runner": dynamic(() => import("./video/boards").then((m) => m.MesaRunnerBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  "cloud-hopper": dynamic(() => import("./video/boards").then((m) => m.CloudHopperBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  jetstream: dynamic(() => import("./video/boards").then((m) => m.JetstreamBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  "river-crossing": dynamic(() => import("./video/boards").then((m) => m.RiverCrossingBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  "tower-stack": dynamic(() => import("./video/boards").then((m) => m.TowerStackBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  "bubble-pop": dynamic(() => import("./video/boards").then((m) => m.BubblePopBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  "ridge-glider": dynamic(() => import("./video/boards").then((m) => m.RidgeGliderBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  moonfall: dynamic(() => import("./video/boards").then((m) => m.MoonfallBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  "neon-circuit": dynamic(() => import("./video/boards").then((m) => m.NeonCircuitBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  "star-tunnel": dynamic(() => import("./video/boards").then((m) => m.StarTunnelBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  "slice-frenzy": dynamic(() => import("./video/boards").then((m) => m.SliceFrenzyBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  "spiral-drop": dynamic(() => import("./video/boards").then((m) => m.SpiralDropBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  "platform-quest": dynamic(() => import("./video/boards").then((m) => m.PlatformQuestBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  "cave-climber": dynamic(() => import("./video/boards").then((m) => m.CaveClimberBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  "frost-run": dynamic(() => import("./video/boards").then((m) => m.FrostRunBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  "garden-defense": dynamic(() => import("./video/boards").then((m) => m.GardenDefenseBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
 };
 
 export function GameBoardRenderer(

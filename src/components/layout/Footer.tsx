@@ -13,7 +13,7 @@ export function Footer() {
           <div>
             <span className="font-display text-[#e5dfd4] font-semibold">Parlor</span>
             <span className="mx-2 text-white/20">|</span>
-            <span>39 classic games &bull; Local AI, arcade cabinets &amp; multiplayer</span>
+            <span>55 games, including original video games &bull; Local AI, arcade cabinets &amp; multiplayer</span>
           </div>
         </div>
         <div className="flex flex-wrap items-center gap-5">

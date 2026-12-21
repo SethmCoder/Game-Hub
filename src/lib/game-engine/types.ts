@@ -37,9 +37,25 @@ export type GameSlug =
   | "word-guess"
   | "liars-dice"
   | "billiards"
-  | "sudoku";
+  | "sudoku"
+  | "mesa-runner"
+  | "cloud-hopper"
+  | "jetstream"
+  | "river-crossing"
+  | "tower-stack"
+  | "bubble-pop"
+  | "ridge-glider"
+  | "moonfall"
+  | "neon-circuit"
+  | "star-tunnel"
+  | "slice-frenzy"
+  | "spiral-drop"
+  | "platform-quest"
+  | "cave-climber"
+  | "frost-run"
+  | "garden-defense";
 
-export type GameCategory = "gambling" | "card" | "arcade" | "board" | "casual";
+export type GameCategory = "gambling" | "card" | "arcade" | "board" | "casual" | "video";
 export type GameMode = "single" | "local" | "private" | "public";
 export type AIDifficulty = "easy" | "medium" | "hard";
 
