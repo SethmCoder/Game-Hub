@@ -19,6 +19,14 @@ import { platformQuest } from "./games/platform-quest";
 import { caveClimber } from "./games/cave-climber";
 import { frostRun } from "./games/frost-run";
 import { gardenDefense } from "./games/garden-defense";
+import { skylineDefense } from "./games/skyline-defense";
+import { artilleryDuel } from "./games/artillery-duel";
+import { relicDepths } from "./games/relic-depths";
+import { beatPulse } from "./games/beat-pulse";
+import { echoKeys } from "./games/echo-keys";
+import { deepCurrent } from "./games/deep-current";
+import { meteorStorm } from "./games/meteor-storm";
+import { targetGallery } from "./games/target-gallery";
 
 type Props = GameBoardProps<ArcadeView, ArcadeAction & GameAction>;
 
@@ -69,4 +77,28 @@ export function FrostRunBoard(props: Props) {
 }
 export function GardenDefenseBoard(props: Props) {
   return <VideoCabinet {...props} definition={gardenDefense} />;
+}
+export function SkylineDefenseBoard(props: Props) {
+  return <VideoCabinet {...props} definition={skylineDefense} />;
+}
+export function ArtilleryDuelBoard(props: Props) {
+  return <VideoCabinet {...props} definition={artilleryDuel} />;
+}
+export function RelicDepthsBoard(props: Props) {
+  return <VideoCabinet {...props} definition={relicDepths} />;
+}
+export function BeatPulseBoard(props: Props) {
+  return <VideoCabinet {...props} definition={beatPulse} />;
+}
+export function EchoKeysBoard(props: Props) {
+  return <VideoCabinet {...props} definition={echoKeys} />;
+}
+export function DeepCurrentBoard(props: Props) {
+  return <VideoCabinet {...props} definition={deepCurrent} />;
+}
+export function MeteorStormBoard(props: Props) {
+  return <VideoCabinet {...props} definition={meteorStorm} />;
+}
+export function TargetGalleryBoard(props: Props) {
+  return <VideoCabinet {...props} definition={targetGallery} />;
 }

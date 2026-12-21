@@ -38,6 +38,8 @@ export function VideoCabinet<S>({
   const stateRef = useRef<S>(definition.create());
   const heldRef = useRef<Set<string>>(new Set());
   const pressedRef = useRef<Set<string>>(new Set());
+  /** Keys used to start the game stay ignored until they are released. */
+  const startKeysRef = useRef<Set<string>>(new Set());
   const pointerRef = useRef({
     x: definition.width / 2,
     y: definition.height / 2,
@@ -86,6 +88,7 @@ export function VideoCabinet<S>({
     setNewBest(false);
     heldRef.current.clear();
     pressedRef.current.clear();
+    startKeysRef.current.clear();
     const next = definition.hud(stateRef.current);
     hudRef.current = next;
     setHud(next);
@@ -155,24 +158,42 @@ export function VideoCabinet<S>({
       ].includes(key);
       if (handled) e.preventDefault();
 
-      if (key === "p") {
+      if (key === "escape") {
         if (!e.repeat) togglePause();
         return;
       }
 
+      if (key === "p" && !definition.usesLetterP) {
+        if (!e.repeat) togglePause();
+        return;
+      }
+
+      const startsGame =
+        !e.repeat &&
+        (key === "enter" || key === "space") &&
+        definition.hud(stateRef.current).status === "ready";
+      if (startsGame) {
+        startKeysRef.current.add(key);
+        startIfReady();
+        return;
+      }
+      if (startKeysRef.current.has(key)) return;
+
       if (!e.repeat) {
         pressedRef.current.add(key);
-        if (key === "enter" || key === "space") startIfReady();
       }
       heldRef.current.add(key);
     };
 
     const onKeyUp = (e: KeyboardEvent) => {
-      heldRef.current.delete(normalizeKey(e.key));
+      const key = normalizeKey(e.key);
+      heldRef.current.delete(key);
+      startKeysRef.current.delete(key);
     };
 
     const onBlur = () => {
       heldRef.current.clear();
+      startKeysRef.current.clear();
       pointerRef.current.down = false;
       const current = definition.hud(stateRef.current);
       if (current.status === "playing") togglePause();
@@ -219,12 +240,15 @@ export function VideoCabinet<S>({
       }
       playSound(snapshot.status === "won" ? "win" : "piece", soundRef.current);
       if (view.phase === "playing") {
+        const summary =
+          snapshot.summary ??
+          `${snapshot.status === "won" ? "Victory" : "Game over"} • ${score.toLocaleString()} pts`;
+        const drawn = snapshot.status === "over" && /\b(draw|tie|tied)\b/i.test(summary);
         actionRef.current({
           type: "finish",
           score,
-          summary:
-            snapshot.summary ??
-            `${snapshot.status === "won" ? "Victory" : "Game over"} • ${score.toLocaleString()} pts`,
+          winnerIndex: snapshot.status === "won" ? 0 : drawn ? null : 1,
+          summary,
         });
       }
     };
@@ -340,11 +364,17 @@ export function VideoCabinet<S>({
 
   const pressTouch = (key: string, active: boolean) => {
     if (active) {
+      if (definition.hud(stateRef.current).status === "ready") {
+        startKeysRef.current.add(key);
+        startIfReady();
+        return;
+      }
+      if (startKeysRef.current.has(key)) return;
       if (!heldRef.current.has(key)) pressedRef.current.add(key);
       heldRef.current.add(key);
-      startIfReady();
     } else {
       heldRef.current.delete(key);
+      startKeysRef.current.delete(key);
     }
   };
 
@@ -530,7 +560,7 @@ export function VideoCabinet<S>({
         </div>
       )}
 
-      <p className="text-[11px] text-center text-[#9d968a]">{definition.hint} • P pauses</p>
+      <p className="text-[11px] text-center text-[#9d968a]">{definition.hint} • {definition.usesLetterP ? "Esc pauses" : "P pauses"}</p>
     </div>
   );
 }

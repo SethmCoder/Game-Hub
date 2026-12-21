@@ -423,6 +423,14 @@ function LocalGameContent() {
           ? meta.maxPlayers === 1
             ? meta.category === "video"
               ? "Video Game"
+              : meta.category === "card"
+              ? "Card Game"
+              : meta.category === "gambling"
+              ? "Casino"
+              : meta.category === "board"
+              ? "Board Game"
+              : meta.category === "casual"
+              ? "Casual"
               : meta.isRealtimeArcade
               ? "Arcade"
               : "Solo"

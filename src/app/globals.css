@@ -256,6 +256,231 @@ body {
     radial-gradient(ellipse at 50% 38%, rgba(22, 101, 52, 0.48) 0%, rgba(13, 16, 23, 0.96) 58%, rgba(6, 7, 12, 1) 100%);
 }
 
+.felt-video-skyline-defense {
+  background:
+    radial-gradient(ellipse at 50% 38%, #0c2340cc 0%, #050b16f5 62%, #06070c 100%);
+}
+
+.felt-video-artillery-duel {
+  background:
+    radial-gradient(ellipse at 50% 38%, #3b2414cc 0%, #120b08f5 62%, #06070c 100%);
+}
+
+.felt-video-relic-depths {
+  background:
+    radial-gradient(ellipse at 50% 38%, #2e1065cc 0%, #0b0714f5 62%, #06070c 100%);
+}
+
+.felt-video-beat-pulse {
+  background:
+    radial-gradient(ellipse at 50% 38%, #2e1065cc 0%, #09051df5 62%, #06070c 100%);
+}
+
+.felt-video-echo-keys {
+  background:
+    radial-gradient(ellipse at 50% 38%, #134e4acc 0%, #042f2ef5 62%, #06070c 100%);
+}
+
+.felt-video-deep-current {
+  background:
+    radial-gradient(ellipse at 50% 38%, #0c4a6ecc 0%, #03121ff5 62%, #06070c 100%);
+}
+
+.felt-video-meteor-storm {
+  background:
+    radial-gradient(ellipse at 50% 38%, #172554cc 0%, #020617f5 62%, #06070c 100%);
+}
+
+.felt-video-target-gallery {
+  background:
+    radial-gradient(ellipse at 50% 38%, #713f12cc 0%, #1c1205f5 62%, #06070c 100%);
+}
+
+.felt-table-cribbage {
+  background:
+    radial-gradient(ellipse at 50% 38%, #3b2a16cc 0%, #120d07f5 62%, #06070c 100%);
+}
+
+.felt-table-euchre {
+  background:
+    radial-gradient(ellipse at 50% 38%, #4c1520cc 0%, #16070af5 62%, #06070c 100%);
+}
+
+.felt-table-gin-rummy {
+  background:
+    radial-gradient(ellipse at 50% 38%, #172554cc 0%, #080d1cf5 62%, #06070c 100%);
+}
+
+.felt-table-spider-solitaire {
+  background:
+    radial-gradient(ellipse at 50% 38%, #064e3bcc 0%, #031b14f5 62%, #06070c 100%);
+}
+
+.felt-table-freecell {
+  background:
+    radial-gradient(ellipse at 50% 38%, #134e4acc 0%, #041c1af5 62%, #06070c 100%);
+}
+
+.felt-table-pyramid-solitaire {
+  background:
+    radial-gradient(ellipse at 50% 38%, #3b0764cc 0%, #12051ff5 62%, #06070c 100%);
+}
+
+.felt-table-canasta {
+  background:
+    radial-gradient(ellipse at 50% 38%, #064e3bcc 0%, #031b14f5 62%, #06070c 100%);
+}
+
+.felt-table-old-maid {
+  background:
+    radial-gradient(ellipse at 50% 38%, #4a2c12cc 0%, #160d05f5 62%, #06070c 100%);
+}
+
+.felt-table-golf-solitaire {
+  background:
+    radial-gradient(ellipse at 50% 38%, #365314cc 0%, #0d1604f5 62%, #06070c 100%);
+}
+
+.felt-table-tripeaks {
+  background:
+    radial-gradient(ellipse at 50% 38%, #14532dcc 0%, #04170df5 62%, #06070c 100%);
+}
+
+.felt-table-roulette {
+  background:
+    radial-gradient(ellipse at 50% 38%, #450a0acc 0%, #071f14f5 62%, #06070c 100%);
+}
+
+.felt-table-craps {
+  background:
+    radial-gradient(ellipse at 50% 38%, #14532dcc 0%, #04170df5 62%, #06070c 100%);
+}
+
+.felt-table-slots {
+  background:
+    radial-gradient(ellipse at 50% 38%, #3b0764cc 0%, #12051ff5 62%, #06070c 100%);
+}
+
+.felt-table-keno {
+  background:
+    radial-gradient(ellipse at 50% 38%, #0c4a6ecc 0%, #03121ff5 62%, #06070c 100%);
+}
+
+.felt-table-three-card-poker {
+  background:
+    radial-gradient(ellipse at 50% 38%, #450a0acc 0%, #160505f5 62%, #06070c 100%);
+}
+
+.felt-table-sic-bo {
+  background:
+    radial-gradient(ellipse at 50% 38%, #4a3510cc 0%, #071f14f5 62%, #06070c 100%);
+}
+
+.felt-table-ultimate-tic-tac-toe {
+  background:
+    radial-gradient(ellipse at 50% 38%, #3b2f1acc 0%, #120e08f5 62%, #06070c 100%);
+}
+
+.felt-table-quoridor {
+  background:
+    radial-gradient(ellipse at 50% 38%, #4a3518cc 0%, #160f06f5 62%, #06070c 100%);
+}
+
+.felt-table-hex {
+  background:
+    radial-gradient(ellipse at 50% 38%, #3f2e14cc 0%, #0c1b2ef5 62%, #06070c 100%);
+}
+
+.felt-table-nine-mens-morris {
+  background:
+    radial-gradient(ellipse at 50% 38%, #3b2f1acc 0%, #120e08f5 62%, #06070c 100%);
+}
+
+.felt-table-mastermind {
+  background:
+    radial-gradient(ellipse at 50% 38%, #450a0acc 0%, #140606f5 62%, #06070c 100%);
+}
+
+.felt-table-ludo {
+  background:
+    radial-gradient(ellipse at 50% 38%, #450a0acc 0%, #0b1f3af5 62%, #06070c 100%);
+}
+
+.felt-table-dots-and-boxes {
+  background:
+    radial-gradient(ellipse at 50% 38%, #3b2f1acc 0%, #120e08f5 62%, #06070c 100%);
+}
+
+.felt-table-go {
+  background:
+    radial-gradient(ellipse at 50% 38%, #5a3c1ccc 0%, #1a1208f5 62%, #06070c 100%);
+}
+
+.felt-table-pente {
+  background:
+    radial-gradient(ellipse at 50% 38%, #3f3424cc 0%, #120f0af5 62%, #06070c 100%);
+}
+
+.felt-table-nonogram {
+  background:
+    radial-gradient(ellipse at 50% 38%, #2a2416cc 0%, #0d0b08f5 62%, #06070c 100%);
+}
+
+.felt-table-word-groups {
+  background:
+    radial-gradient(ellipse at 50% 38%, #2e1065cc 0%, #10071ff5 62%, #06070c 100%);
+}
+
+.felt-table-mini-crossword {
+  background:
+    radial-gradient(ellipse at 50% 38%, #2a2416cc 0%, #0d0b08f5 62%, #06070c 100%);
+}
+
+.felt-table-hangman {
+  background:
+    radial-gradient(ellipse at 50% 38%, #4a2c12cc 0%, #160d05f5 62%, #06070c 100%);
+}
+
+.felt-table-memory-match {
+  background:
+    radial-gradient(ellipse at 50% 38%, #2e1065cc 0%, #10071ff5 62%, #06070c 100%);
+}
+
+.felt-table-fifteen-puzzle {
+  background:
+    radial-gradient(ellipse at 50% 38%, #3b2f1acc 0%, #120e08f5 62%, #06070c 100%);
+}
+
+.felt-table-mahjong-solitaire {
+  background:
+    radial-gradient(ellipse at 50% 38%, #14532dcc 0%, #04170df5 62%, #06070c 100%);
+}
+
+.felt-table-farkle {
+  background:
+    radial-gradient(ellipse at 50% 38%, #3b2f1acc 0%, #120e08f5 62%, #06070c 100%);
+}
+
+.felt-table-darts-501 {
+  background:
+    radial-gradient(ellipse at 50% 38%, #450a0acc 0%, #120505f5 62%, #06070c 100%);
+}
+
+.felt-table-ten-pin-bowling {
+  background:
+    radial-gradient(ellipse at 50% 38%, #3b2a16cc 0%, #0c1b2ef5 62%, #06070c 100%);
+}
+
+.felt-table-shuffleboard {
+  background:
+    radial-gradient(ellipse at 50% 38%, #5a3c1ccc 0%, #1a1208f5 62%, #06070c 100%);
+}
+
+.felt-table-carrom {
+  background:
+    radial-gradient(ellipse at 50% 38%, #5a3c1ccc 0%, #1a1208f5 62%, #06070c 100%);
+}
+
 /* Subtle noise grain overlay for felt realism */
 .felt-grain {
   background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);

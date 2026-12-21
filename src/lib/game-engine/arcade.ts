@@ -139,8 +139,8 @@ export function createArcadeEngine(
       let isDraw = false;
       if (action.winnerIndex === null) {
         isDraw = true;
-      } else if (action.winnerIndex === 1 && p1) {
-        winners = [p1.id];
+      } else if (action.winnerIndex === 1) {
+        winners = p1 ? [p1.id] : [];
       } else if (action.winnerIndex === 0 || !p1) {
         winners = action.score > 0 || !p1 ? [p0.id] : [];
       }

@@ -1,4 +1,5 @@
 import type { GameSlug } from "@/lib/game-engine/types";
+import { EXPANSION_TUTORIALS } from "./expansion-metadata";
 
 export type TutorialVisual =
   | {
@@ -49,7 +50,7 @@ export interface TutorialStep {
   };
 }
 
-export const GAME_TUTORIALS: Record<GameSlug, TutorialStep[]> = {
+export const GAME_TUTORIALS = {
   poker: [
     {
       title: "The Goal: Best 5-Card Hand",
@@ -1442,7 +1443,32 @@ export const GAME_TUTORIALS: Record<GameSlug, TutorialStep[]> = {
       tip: "Frost towers slow enemies so your damage towers have more time to hit them. Bosses arrive every fifth wave.",
     },
   ],
-};
+  ...(Object.fromEntries(
+    Object.entries(EXPANSION_TUTORIALS).map(([slug, steps]) => [
+      slug,
+      steps.map((step, index) => ({
+        title: step.title,
+        body: step.body,
+        tip: index === 1 ? "Your best score is saved on this device. Use Restart or Play again to start over." : undefined,
+        visual: {
+          kind: "flow" as const,
+          nodes:
+            index === 0
+              ? [
+                  { title: "Start", sub: "Click or Space" },
+                  { title: "Play", sub: "Follow the controls" },
+                  { title: "Finish", sub: "Reach the goal" },
+                ]
+              : [
+                  { title: "Play", sub: "Make your moves" },
+                  { title: "Score", sub: "Track progress" },
+                  { title: "Result", sub: "Finish the game" },
+                ],
+        },
+      })),
+    ])
+  ) as Record<string, TutorialStep[]>),
+} as Record<GameSlug, TutorialStep[]>;
 
 function videoTutorial(
   keyA: string,

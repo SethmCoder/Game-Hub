@@ -1,4 +1,5 @@
 import type { GameMeta, GameSlug } from "@/lib/game-engine/types";
+import { EXPANSION_GAME_META } from "./expansion-metadata";
 
 interface VideoMetaSeed {
   slug: GameSlug;
@@ -123,8 +124,8 @@ const VIDEO_META_SEEDS: VideoMetaSeed[] = [
     tagline: "Swipe through flying fruit, chain combos, and avoid bombs.",
     description: "Fruit arcs up from the bottom of a wooden board. Slice it with quick swipes, build combos, and keep your blade away from bombs.",
     objective: "Slice as much fruit as possible during 90 seconds.",
-    controls: ["Press and drag across fruit to slice it.", "Slice several fruits in quick succession for combo points.", "Avoid slicing bombs.", "Fruit that falls without being sliced costs a life."],
-    winning: "Survive until the timer ends. Losing all three lives ends the round early.",
+    controls: ["Press and drag across fruit to slice it.", "Slice several fruits in quick succession for combo points.", "Avoid slicing bombs.", "Fruit that falls without being sliced costs 5 points."],
+    winning: "Survive until the timer ends. Slicing a bomb costs a life, and losing all three lives ends the round early.",
     accent: "#fb7185", surfaceFrom: "#6b3a22", surfaceTo: "#2a160d", minutes: "2 min", complexity: "Casual",
   },
   {
@@ -1964,6 +1965,7 @@ export const GAMES_META: readonly GameMeta[] = [
     },
   },
   ...VIDEO_GAME_META,
+  ...EXPANSION_GAME_META,
 ];
 
 export const GAMES_BY_SLUG: Record<GameSlug, GameMeta> = Object.fromEntries(

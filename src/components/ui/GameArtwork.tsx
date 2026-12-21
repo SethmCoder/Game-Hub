@@ -2,6 +2,7 @@ import React from "react";
 import type { GameSlug } from "@/lib/game-engine/types";
 import { GAMES_BY_SLUG } from "@/games/metadata";
 import { cn } from "@/lib/utils";
+import { ExpansionArtwork } from "./ExpansionArtwork";
 
 interface GameArtworkProps {
   slug: GameSlug;
@@ -799,6 +800,7 @@ export function GameArtwork({ slug, className, compact = false }: GameArtworkPro
       )}
 
       <VideoArtwork slug={slug} compact={compact} />
+      <ExpansionArtwork slug={slug} compact={compact} />
 
       {slug === "sudoku" && (
         <div className={cn("relative w-22 h-22 rounded-lg bg-[#101524] border-2 border-[#d9ab4e]/70 p-1 shadow-2xl grid grid-cols-3 gap-0.5", compact ? "scale-75" : "scale-100")}>

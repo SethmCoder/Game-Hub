@@ -48,6 +48,8 @@ export interface VideoDefinition<S> {
   mobileView?: { width: number; height: number };
   /** Controls shown below the canvas on narrow screens. */
   mobileButtons?: TouchButton[];
+  /** Letter games receive P as typed input; Escape or the Pause button pauses them. */
+  usesLetterP?: boolean;
   create: () => S;
   begin: (state: S) => void;
   update: (state: S, input: FrameInput, dt: number) => void;
