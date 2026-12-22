@@ -148,6 +148,7 @@ const VIDEO_GAMES: [GameSlug, string][] = [
   ["ten-pin-bowling", "Bowl ten frames"],
   ["shuffleboard", "Slide into the scoring zones"],
   ["carrom", "Pocket your coins and the queen"],
+  ["parlor-rush", "Collect the house marks across the parlor table"],
 ];
 
 const videoEngines = Object.fromEntries(

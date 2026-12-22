@@ -481,6 +481,11 @@ body {
     radial-gradient(ellipse at 50% 38%, #5a3c1ccc 0%, #1a1208f5 62%, #06070c 100%);
 }
 
+.felt-video-parlor-rush {
+  background:
+    radial-gradient(ellipse at 50% 38%, #1f7a4dcc 0%, #120c08f5 62%, #06070c 100%);
+}
+
 /* Subtle noise grain overlay for felt realism */
 .felt-grain {
   background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);

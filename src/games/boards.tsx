@@ -123,6 +123,7 @@ const BOARDS: Record<GameSlug, AnyBoard> = {
   "ten-pin-bowling": dynamic(() => import("./table/boards").then((m) => m.TenPinBowlingBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
   shuffleboard: dynamic(() => import("./table/boards").then((m) => m.ShuffleboardBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
   carrom: dynamic(() => import("./table/boards").then((m) => m.CarromBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
+  "parlor-rush": dynamic(() => import("./video/boards").then((m) => m.ParlorRushBoard), { loading: BoardFallback, ssr: false }) as AnyBoard,
 };
 
 export function GameBoardRenderer(

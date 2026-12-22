@@ -447,6 +447,28 @@ const SEEDS: ExpansionSeed[] = [
     accent: "#e7c56b", from: "#5a3c1c", to: "#1a1208", minutes: "4–10 min", complexity: "Moderate",
     aiNote: "You play against a computer opponent.",
   },
+  {
+    slug: "parlor-rush",
+    name: "Parlor Rush",
+    category: "video",
+    tags: ["video", "arcade"],
+    tagline: "Race a brass house chip across a living parlor table.",
+    description: "An original Parlor cabinet. Steer the house chip around a velvet table while dice roll, cards slide, and spotlights sweep. Collect every house mark to clear the round.",
+    objective: "Clear 8 rounds by collecting every house mark without losing all three lives.",
+    gameplay: [
+      "Move with the arrow keys, WASD, or by holding the pointer on the table.",
+      "Press Space, Enter, or the Dash button to burst through danger.",
+      "Collect every gold house mark before the round timer runs out. Each mark in a combo scores more.",
+      "Dice roll from the first round, cards slide in from round 3, and spotlights sweep from round 5. A second spotlight arrives on the last round. The center ring is safe from spotlights.",
+    ],
+    winning: "Clear all 8 rounds. Losing all three lives ends the run.",
+    accent: "#d9ab4e",
+    from: "#1f7a4d",
+    to: "#120c08",
+    minutes: "3–6 min",
+    complexity: "Moderate",
+    featured: true,
+  },
 ];
 
 export const EXPANSION_GAME_META: GameMeta[] = SEEDS.map((seed) => ({

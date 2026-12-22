@@ -421,7 +421,9 @@ function LocalGameContent() {
       modeLabel={
         mode === "single"
           ? meta.maxPlayers === 1
-            ? meta.category === "video"
+            ? meta.slug === "parlor-rush"
+              ? "Video Game · Arcade"
+              : meta.category === "video"
               ? "Video Game"
               : meta.category === "card"
               ? "Card Game"

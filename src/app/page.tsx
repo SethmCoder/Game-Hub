@@ -22,7 +22,7 @@ export default function HomePage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 py-14 sm:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#d9ab4e]/12 border border-[#d9ab4e]/30 text-xs font-medium text-[#f0c975]">
-                <span>100 Games</span>
+                <span>101 Games</span>
                 <span className="text-[#d9ab4e]/50">&bull;</span>
                 <span>Interactive Tutorials</span>
                 <span className="text-[#d9ab4e]/50">&bull;</span>
@@ -33,7 +33,7 @@ export default function HomePage() {
                 <span className="text-[#e2b85e] italic">game table.</span>
               </h1>
               <p className="text-base sm:text-lg text-[#b3aca0] max-w-xl leading-relaxed">
-                Play 100 games—from Texas Hold&apos;em, Hearts, Mahjong, Chess, Othello, and
+                Play 101 games—from Texas Hold&apos;em, Hearts, Mahjong, Chess, Othello, and
                 8-Ball Pool to 60fps Pinball, Tetris, Pac-Maze, Air Hockey, and Yahtzee—each
                 complete with an interactive tutorial.
               </p>
@@ -102,7 +102,7 @@ export default function HomePage() {
               href="/games"
               className="text-sm font-medium text-[#d9ab4e] hover:text-[#f0c975] inline-flex items-center gap-1"
             >
-              View all 100
+              View all 101
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -191,7 +191,9 @@ export default function HomePage() {
           </div>
 
           {CATEGORY_LIST.map((cat) => {
-            const items = GAMES_META.filter((g) => g.category === cat.id);
+            const items = GAMES_META.filter(
+              (g) => g.category === cat.id || (g.slug === "parlor-rush" && g.tags.includes(cat.id))
+            );
             if (items.length === 0) return null;
             return (
               <div key={cat.id} className="space-y-4">

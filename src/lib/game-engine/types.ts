@@ -98,7 +98,8 @@ export type GameSlug =
   | "darts-501"
   | "ten-pin-bowling"
   | "shuffleboard"
-  | "carrom";
+  | "carrom"
+  | "parlor-rush";
 
 export type GameCategory = "gambling" | "card" | "arcade" | "board" | "casual" | "video";
 export type GameMode = "single" | "local" | "private" | "public";

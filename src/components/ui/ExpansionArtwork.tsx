@@ -545,6 +545,21 @@ export function ExpansionArtwork({ slug, compact }: { slug: GameSlug; compact: b
           <span className="absolute left-1/2 bottom-1 w-4 h-4 -translate-x-1/2 rounded-full bg-[#f5ecd7] border-2 border-red-500" />
         </div>
       );
+    case "parlor-rush":
+      return (
+        <div className={cn(wrap, "w-28 h-20 rounded-lg overflow-hidden bg-[#146b42] border-2 border-[#6b3f22]")}>
+          <div className="absolute left-2 top-2 w-7 h-9 rounded-sm bg-[#fbf7ee] text-[#be123c] text-[10px] font-bold flex items-center justify-center rotate-[-12deg]">K♥</div>
+          <div className="absolute right-3 top-3 w-6 h-6 rounded-sm bg-[#f8f1e3] border border-amber-700 grid grid-cols-2 gap-0.5 p-1">
+            <span className="w-1 h-1 rounded-full bg-slate-900" />
+            <span className="w-1 h-1 rounded-full bg-slate-900 justify-self-end" />
+            <span className="w-1 h-1 rounded-full bg-slate-900 self-end" />
+            <span className="w-1 h-1 rounded-full bg-slate-900 justify-self-end self-end" />
+          </div>
+          <div className="absolute left-1/2 top-1/2 w-8 h-8 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#d9ab4e] border-2 border-dashed border-[#fff4cc] flex items-center justify-center text-[10px] font-black text-[#3f2a10]">P</div>
+          <div className="absolute left-4 bottom-2 w-3 h-3 rounded-full bg-[#f6d58a] border border-[#fff7d6]" />
+          <div className="absolute right-5 bottom-3 w-10 h-6 bg-yellow-200/25" style={{ clipPath: "polygon(0 50%, 100% 0, 100% 100%)" }} />
+        </div>
+      );
     default:
       return null;
   }

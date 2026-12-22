@@ -27,6 +27,7 @@ import { echoKeys } from "./games/echo-keys";
 import { deepCurrent } from "./games/deep-current";
 import { meteorStorm } from "./games/meteor-storm";
 import { targetGallery } from "./games/target-gallery";
+import { parlorRush } from "./games/parlor-rush";
 
 type Props = GameBoardProps<ArcadeView, ArcadeAction & GameAction>;
 
@@ -101,4 +102,7 @@ export function MeteorStormBoard(props: Props) {
 }
 export function TargetGalleryBoard(props: Props) {
   return <VideoCabinet {...props} definition={targetGallery} />;
+}
+export function ParlorRushBoard(props: Props) {
+  return <VideoCabinet {...props} definition={parlorRush} />;
 }
