@@ -481,10 +481,35 @@ body {
     radial-gradient(ellipse at 50% 38%, #5a3c1ccc 0%, #1a1208f5 62%, #06070c 100%);
 }
 
-.felt-video-parlor-rush {
+.felt-table-gilded-drop {
   background:
-    radial-gradient(ellipse at 50% 38%, #1f7a4dcc 0%, #120c08f5 62%, #06070c 100%);
+    radial-gradient(ellipse at 50% 38%, #3a2416cc 0%, #120c08f5 62%, #06070c 100%);
 }
+
+.felt-video-lantern-vale {
+  background:
+    radial-gradient(ellipse at 50% 32%, #243044cc 0%, #0b1220f5 62%, #06070c 100%);
+}
+
+.felt-table-ring-toss { background: radial-gradient(ellipse at 50% 38%, #3b2144cc 0%, #140e18f5 62%, #06070c 100%); }
+.felt-table-claw-catch { background: radial-gradient(ellipse at 50% 38%, #243044cc 0%, #0b1018f5 62%, #06070c 100%); }
+.felt-table-hoop-shot { background: radial-gradient(ellipse at 50% 38%, #1e293bcc 0%, #0f1724f5 62%, #06070c 100%); }
+.felt-table-brass-maze { background: radial-gradient(ellipse at 50% 38%, #3a2416cc 0%, #120c08f5 62%, #06070c 100%); }
+.felt-video-harbor-haul { background: radial-gradient(ellipse at 50% 32%, #0e7490cc 0%, #083344f5 62%, #06070c 100%); }
+.felt-video-gem-burrow { background: radial-gradient(ellipse at 50% 32%, #3f2a1ccc 0%, #1a100cf5 62%, #06070c 100%); }
+.felt-video-vault-run { background: radial-gradient(ellipse at 50% 32%, #292524cc 0%, #0c0a09f5 62%, #06070c 100%); }
+.felt-video-clockwork-keep { background: radial-gradient(ellipse at 50% 32%, #1e293bcc 0%, #0f172af5 62%, #06070c 100%); }
+.felt-table-abalone { background: radial-gradient(ellipse at 50% 38%, #5a3c1ccc 0%, #1a1208f5 62%, #06070c 100%); }
+.felt-table-royal-game-of-ur { background: radial-gradient(ellipse at 50% 38%, #5a3c1ccc 0%, #1a1208f5 62%, #06070c 100%); }
+.felt-table-santorini { background: radial-gradient(ellipse at 50% 38%, #3f4d63cc 0%, #121820f5 62%, #06070c 100%); }
+.felt-table-palace { background: radial-gradient(ellipse at 50% 38%, #6e2436cc 0%, #1c070ef5 62%, #06070c 100%); }
+.felt-table-speed { background: radial-gradient(ellipse at 50% 38%, #263f72cc 0%, #080f22f5 62%, #06070c 100%); }
+.felt-table-scopa { background: radial-gradient(ellipse at 50% 38%, #4d5e2ecc 0%, #121808f5 62%, #06070c 100%); }
+.felt-table-pai-gow-poker { background: radial-gradient(ellipse at 50% 38%, #147a48cc 0%, #06351ff5 62%, #06070c 100%); }
+.felt-table-let-it-ride { background: radial-gradient(ellipse at 50% 38%, #0c5c36cc 0%, #06351ff5 62%, #06070c 100%); }
+.felt-table-sokoban { background: radial-gradient(ellipse at 50% 38%, #3f2a1ccc 0%, #1a100cf5 62%, #06070c 100%); }
+.felt-table-lights-out { background: radial-gradient(ellipse at 50% 38%, #1e293bcc 0%, #0b1220f5 62%, #06070c 100%); }
+.felt-table-word-hunt { background: radial-gradient(ellipse at 50% 38%, #1e3a5fcc 0%, #0b1220f5 62%, #06070c 100%); }
 
 /* Subtle noise grain overlay for felt realism */
 .felt-grain {

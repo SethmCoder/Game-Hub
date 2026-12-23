@@ -46,7 +46,7 @@ export const CATEGORY_LIST: readonly CategoryInfo[] = [
     id: "video",
     label: "Video Games",
     shortLabel: "Video Games",
-    description: "Original action games made for Parlor — runners, flyers, platformers, racers, and tower defense.",
+    description: "Original action games made for Parlor — runners, flyers, platformers, racers, tower defense, and a 2.5D estate.",
     badgeClass: "bg-orange-500/18 text-orange-200 border-orange-400/30",
     accentColor: "#fb923c",
   },

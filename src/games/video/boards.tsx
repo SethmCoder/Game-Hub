@@ -27,7 +27,16 @@ import { echoKeys } from "./games/echo-keys";
 import { deepCurrent } from "./games/deep-current";
 import { meteorStorm } from "./games/meteor-storm";
 import { targetGallery } from "./games/target-gallery";
-import { parlorRush } from "./games/parlor-rush";
+import { gildedDrop } from "./games/gilded-drop";
+import { lanternVale } from "./games/lantern-vale";
+import { ringToss } from "./games/ring-toss";
+import { clawCatch } from "./games/claw-catch";
+import { hoopShot } from "./games/hoop-shot";
+import { brassMaze } from "./games/brass-maze";
+import { harborHaul } from "./games/harbor-haul";
+import { gemBurrow } from "./games/gem-burrow";
+import { vaultRun } from "./games/vault-run";
+import { clockworkKeep } from "./games/clockwork-keep";
 
 type Props = GameBoardProps<ArcadeView, ArcadeAction & GameAction>;
 
@@ -103,6 +112,33 @@ export function MeteorStormBoard(props: Props) {
 export function TargetGalleryBoard(props: Props) {
   return <VideoCabinet {...props} definition={targetGallery} />;
 }
-export function ParlorRushBoard(props: Props) {
-  return <VideoCabinet {...props} definition={parlorRush} />;
+export function GildedDropBoard(props: Props) {
+  return <VideoCabinet {...props} definition={gildedDrop} />;
+}
+export function LanternValeBoard(props: Props) {
+  return <VideoCabinet {...props} definition={lanternVale} />;
+}
+export function RingTossBoard(props: Props) {
+  return <VideoCabinet {...props} definition={ringToss} />;
+}
+export function ClawCatchBoard(props: Props) {
+  return <VideoCabinet {...props} definition={clawCatch} />;
+}
+export function HoopShotBoard(props: Props) {
+  return <VideoCabinet {...props} definition={hoopShot} />;
+}
+export function BrassMazeBoard(props: Props) {
+  return <VideoCabinet {...props} definition={brassMaze} />;
+}
+export function HarborHaulBoard(props: Props) {
+  return <VideoCabinet {...props} definition={harborHaul} />;
+}
+export function GemBurrowBoard(props: Props) {
+  return <VideoCabinet {...props} definition={gemBurrow} />;
+}
+export function VaultRunBoard(props: Props) {
+  return <VideoCabinet {...props} definition={vaultRun} />;
+}
+export function ClockworkKeepBoard(props: Props) {
+  return <VideoCabinet {...props} definition={clockworkKeep} />;
 }

@@ -25,7 +25,7 @@ const jetbrains = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Parlor — Digital Game Room",
   description:
-    "Play 101 tabletop, card, board, arcade, and original video games digitally with interactive tutorials, local AI opponents, pass-and-play, or real-time online multiplayer rooms.",
+    "Play 121 tabletop, card, board, arcade, and original video games digitally with interactive tutorials, local AI opponents, pass-and-play, or real-time online multiplayer rooms.",
 };
 
 export default function RootLayout({

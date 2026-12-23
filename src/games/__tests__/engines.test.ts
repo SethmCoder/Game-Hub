@@ -16,9 +16,9 @@ function makeSeats(count: number, difficulty: "easy" | "medium" | "hard" = "medi
   }));
 }
 
-describe("Game Registry & All 101 Engines", () => {
-  it("registers all 101 games in metadata, engines, AIs, and tutorials", () => {
-    expect(GAMES_META).toHaveLength(101);
+describe("Game Registry & All 121 Engines", () => {
+  it("registers all 121 games in metadata, engines, AIs, and tutorials", () => {
+    expect(GAMES_META).toHaveLength(121);
     for (const meta of GAMES_META) {
       expect(GAME_ENGINES[meta.slug]).toBeDefined();
       expect(GAME_ENGINES[meta.slug].slug).toBe(meta.slug);

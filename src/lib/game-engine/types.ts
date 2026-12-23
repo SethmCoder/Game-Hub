@@ -99,7 +99,27 @@ export type GameSlug =
   | "ten-pin-bowling"
   | "shuffleboard"
   | "carrom"
-  | "parlor-rush";
+  | "gilded-drop"
+  | "lantern-vale"
+  | "ring-toss"
+  | "claw-catch"
+  | "hoop-shot"
+  | "brass-maze"
+  | "harbor-haul"
+  | "gem-burrow"
+  | "vault-run"
+  | "clockwork-keep"
+  | "abalone"
+  | "royal-game-of-ur"
+  | "santorini"
+  | "palace"
+  | "speed"
+  | "scopa"
+  | "pai-gow-poker"
+  | "let-it-ride"
+  | "sokoban"
+  | "lights-out"
+  | "word-hunt";
 
 export type GameCategory = "gambling" | "card" | "arcade" | "board" | "casual" | "video";
 export type GameMode = "single" | "local" | "private" | "public";

@@ -47,6 +47,18 @@ import { tenPinBowling } from "./pub/ten-pin-bowling";
 import { shuffleboard } from "./pub/shuffleboard";
 import { carrom } from "./pub/carrom";
 
+import { abalone } from "./board/abalone";
+import { royalGameOfUr } from "./board/royal-game-of-ur";
+import { santorini } from "./board/santorini";
+import { palace } from "./cards/palace";
+import { speed } from "./cards/speed";
+import { scopa } from "./cards/scopa";
+import { paiGowPoker } from "./casino/pai-gow-poker";
+import { letItRide } from "./casino/let-it-ride";
+import { sokoban } from "./casual/sokoban";
+import { lightsOut } from "./casual/lights-out";
+import { wordHunt } from "./casual/word-hunt";
+
 type Props = GameBoardProps<ArcadeView, ArcadeAction & GameAction>;
 
 function cabinet<S>(definition: VideoDefinition<S>) {
@@ -96,3 +108,15 @@ export const Darts501Board = cabinet(darts501);
 export const TenPinBowlingBoard = cabinet(tenPinBowling);
 export const ShuffleboardBoard = cabinet(shuffleboard);
 export const CarromBoard = cabinet(carrom);
+
+export const AbaloneBoard = cabinet(abalone);
+export const RoyalGameOfUrBoard = cabinet(royalGameOfUr);
+export const SantoriniBoard = cabinet(santorini);
+export const PalaceBoard = cabinet(palace);
+export const SpeedBoard = cabinet(speed);
+export const ScopaBoard = cabinet(scopa);
+export const PaiGowPokerBoard = cabinet(paiGowPoker);
+export const LetItRideBoard = cabinet(letItRide);
+export const SokobanBoard = cabinet(sokoban);
+export const LightsOutBoard = cabinet(lightsOut);
+export const WordHuntBoard = cabinet(wordHunt);

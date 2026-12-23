@@ -545,19 +545,185 @@ export function ExpansionArtwork({ slug, compact }: { slug: GameSlug; compact: b
           <span className="absolute left-1/2 bottom-1 w-4 h-4 -translate-x-1/2 rounded-full bg-[#f5ecd7] border-2 border-red-500" />
         </div>
       );
-    case "parlor-rush":
+    case "gilded-drop":
       return (
-        <div className={cn(wrap, "w-28 h-20 rounded-lg overflow-hidden bg-[#146b42] border-2 border-[#6b3f22]")}>
-          <div className="absolute left-2 top-2 w-7 h-9 rounded-sm bg-[#fbf7ee] text-[#be123c] text-[10px] font-bold flex items-center justify-center rotate-[-12deg]">K♥</div>
-          <div className="absolute right-3 top-3 w-6 h-6 rounded-sm bg-[#f8f1e3] border border-amber-700 grid grid-cols-2 gap-0.5 p-1">
-            <span className="w-1 h-1 rounded-full bg-slate-900" />
-            <span className="w-1 h-1 rounded-full bg-slate-900 justify-self-end" />
-            <span className="w-1 h-1 rounded-full bg-slate-900 self-end" />
-            <span className="w-1 h-1 rounded-full bg-slate-900 justify-self-end self-end" />
-          </div>
-          <div className="absolute left-1/2 top-1/2 w-8 h-8 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#d9ab4e] border-2 border-dashed border-[#fff4cc] flex items-center justify-center text-[10px] font-black text-[#3f2a10]">P</div>
-          <div className="absolute left-4 bottom-2 w-3 h-3 rounded-full bg-[#f6d58a] border border-[#fff7d6]" />
-          <div className="absolute right-5 bottom-3 w-10 h-6 bg-yellow-200/25" style={{ clipPath: "polygon(0 50%, 100% 0, 100% 100%)" }} />
+        <div className={cn(wrap, "w-24 h-28 rounded-lg overflow-hidden bg-[#e7d3a6] border-2 border-[#8a5a2b]")}>
+          <div className="absolute left-3 top-3 w-2 h-2 rounded-full bg-[#c4a46a]" />
+          <div className="absolute left-8 top-4 w-2 h-2 rounded-full bg-[#f5c451]" />
+          <div className="absolute left-14 top-3 w-2 h-2 rounded-full bg-[#c4a46a]" />
+          <div className="absolute left-5 top-8 w-2 h-2 rounded-full bg-[#c4a46a]" />
+          <div className="absolute left-11 top-9 w-2 h-2 rounded-full bg-[#c4a46a]" />
+          <div className="absolute left-1/2 top-12 w-4 h-4 -translate-x-1/2 rounded-full bg-[#e2b85e] border border-[#fff4cc]" />
+          <div className="absolute left-2 bottom-2 w-5 h-4 rounded-sm bg-[#6b3f22]" />
+          <div className="absolute left-9 bottom-2 w-5 h-4 rounded-sm bg-[#7f1d1d]" />
+          <div className="absolute right-2 bottom-2 w-5 h-4 rounded-sm bg-[#6b3f22]" />
+        </div>
+      );
+    case "lantern-vale":
+      return (
+        <div className={cn(wrap, "w-28 h-20 rounded-lg overflow-hidden bg-[#1b2838] border border-[#f0c975]/40")}>
+          <div className="absolute right-3 top-2 w-4 h-4 rounded-full bg-[#f4e7c3]" />
+          <div className="absolute left-0 right-0 bottom-0 h-8 bg-[#163022]" />
+          <div className="absolute left-3 bottom-3 w-2 h-8 bg-[#8a6a3a]" />
+          <div className="absolute left-2 bottom-10 w-4 h-4 rounded-sm bg-[#fde68a] shadow-[0_0_10px_#fde68a]" />
+          <div className="absolute right-6 bottom-2 w-3 h-7 rounded-t-full bg-[#7f1d1d]" />
+          <div className="absolute left-10 bottom-4 w-10 h-3 bg-[#c4a46a]/50" style={{ clipPath: "polygon(18% 100%, 82% 100%, 100% 0, 0 0)" }} />
+        </div>
+      );
+    case "ring-toss":
+      return (
+        <div className={cn(wrap, "w-28 h-20 rounded-lg bg-[#2a1830] border border-[#f0abfc]/40")}>
+          <span className="absolute left-4 bottom-3 w-2 h-10 bg-[#c4a46a]" />
+          <span className="absolute left-10 bottom-3 w-2 h-12 bg-[#c4a46a]" />
+          <span className="absolute left-16 bottom-3 w-2 h-9 bg-[#c4a46a]" />
+          <span className="absolute left-8 top-4 w-7 h-4 rounded-full border-2 border-white" />
+        </div>
+      );
+    case "claw-catch":
+      return (
+        <div className={cn(wrap, "w-28 h-20 rounded-lg bg-[#1b2438] border border-[#7dd3fc]/40")}>
+          <span className="absolute left-1/2 top-2 w-0.5 h-8 bg-slate-300" />
+          <span className="absolute left-[46px] top-9 w-8 h-2 bg-slate-200" />
+          <span className="absolute left-6 bottom-3 w-5 h-5 rounded-full bg-pink-400" />
+          <span className="absolute right-6 bottom-3 w-4 h-4 rounded-full bg-amber-300" />
+        </div>
+      );
+    case "hoop-shot":
+      return (
+        <div className={cn(wrap, "w-28 h-20 rounded-lg bg-[#1e293b] border border-orange-300/40")}>
+          <span className="absolute right-5 top-3 w-8 h-6 bg-white" />
+          <span className="absolute right-6 top-8 w-6 h-2 rounded-full border-2 border-orange-400" />
+          <span className="absolute left-6 bottom-3 w-5 h-5 rounded-full bg-orange-500" />
+        </div>
+      );
+    case "brass-maze":
+      return (
+        <div className={cn(wrap, "w-24 h-24 rounded-md bg-[#d7b27a] border-2 border-[#6b4428]")}>
+          <span className="absolute left-2 top-2 w-8 h-2 bg-[#6b4428]" />
+          <span className="absolute right-2 top-6 w-2 h-10 bg-[#6b4428]" />
+          <span className="absolute left-6 bottom-4 w-10 h-2 bg-[#6b4428]" />
+          <span className="absolute left-8 top-10 w-3 h-3 rounded-full bg-[#e2b85e]" />
+        </div>
+      );
+    case "harbor-haul":
+      return (
+        <div className={cn(wrap, "w-28 h-20 rounded-lg overflow-hidden bg-[#0e7490]")}>
+          <span className="absolute inset-x-0 top-0 h-7 bg-[#7dd3fc]" />
+          <span className="absolute left-3 bottom-4 w-12 h-4 rounded-sm bg-[#7c4a22]" />
+          <span className="absolute right-6 bottom-6 w-6 h-3 rounded-full bg-[#bae6fd]" />
+        </div>
+      );
+    case "gem-burrow":
+      return (
+        <div className={cn(wrap, "w-28 h-20 rounded-lg bg-[#3f2a1c] border border-[#67e8f9]/30")}>
+          <span className="absolute left-4 top-4 w-4 h-4 bg-[#67e8f9] rotate-45" />
+          <span className="absolute right-5 bottom-4 w-5 h-4 rounded bg-orange-400" />
+          <span className="absolute left-10 bottom-3 w-8 h-2 bg-[#8a5a32]" />
+        </div>
+      );
+    case "vault-run":
+      return (
+        <div className={cn(wrap, "w-28 h-20 rounded-lg bg-[#1c1917] border border-red-300/30")}>
+          <span className="absolute left-4 bottom-3 w-4 h-6 rounded bg-white" />
+          <span className="absolute right-5 bottom-4 w-4 h-5 rounded bg-red-400" />
+          <span className="absolute right-3 top-4 w-8 h-6 bg-red-400/20" style={{ clipPath: "polygon(0 50%, 100% 0, 100% 100%)" }} />
+        </div>
+      );
+    case "clockwork-keep":
+      return (
+        <div className={cn(wrap, "w-28 h-20 rounded-lg bg-[#1e293b] border border-[#f0c14b]/40")}>
+          <span className="absolute left-4 bottom-3 w-16 h-2 bg-stone-400" />
+          <span className="absolute right-6 top-4 w-7 h-7 rounded-full border-4 border-[#f0c14b]" />
+          <span className="absolute left-8 bottom-5 w-3 h-5 rounded bg-white" />
+        </div>
+      );
+    case "abalone":
+      return (
+        <div className={cn(wrap, "w-24 h-24 rounded-full bg-[#c99a62] border-2 border-[#6b4428]")}>
+          <span className="absolute left-4 top-5 w-3 h-3 rounded-full bg-white" />
+          <span className="absolute left-9 top-4 w-3 h-3 rounded-full bg-white" />
+          <span className="absolute right-5 bottom-5 w-3 h-3 rounded-full bg-slate-800" />
+          <span className="absolute left-8 bottom-6 w-3 h-3 rounded-full bg-slate-800" />
+        </div>
+      );
+    case "royal-game-of-ur":
+      return (
+        <div className={cn(wrap, "w-28 h-16 rounded-md bg-[#5a3c1c] border border-[#f0c975]/40 grid grid-cols-4 gap-1 p-2")}>
+          {Array.from({ length: 8 }, (_, i) => (
+            <span key={i} className={cn("rounded-sm", i === 2 || i === 5 ? "bg-[#7f1d1d]" : "bg-[#e7d3a1]")} />
+          ))}
+        </div>
+      );
+    case "santorini":
+      return (
+        <div className={cn(wrap, "w-24 h-20")}>
+          <span className="absolute left-3 bottom-2 w-8 h-4 bg-stone-300" />
+          <span className="absolute left-5 bottom-6 w-5 h-4 bg-stone-100" />
+          <span className="absolute right-4 bottom-2 w-8 h-8 bg-stone-200" />
+          <span className="absolute right-6 bottom-10 w-4 h-4 rounded-full bg-white border border-amber-300" />
+        </div>
+      );
+    case "palace":
+      return (
+        <div className={wrap}>
+          <CardBack className="left-3 top-3 -rotate-12" />
+          <CardFace rank="10" suit="♠" className="left-10 top-2" />
+          <CardFace rank="2" suit="♥" red className="left-[68px] top-4 rotate-12" />
+        </div>
+      );
+    case "speed":
+      return (
+        <div className={wrap}>
+          <CardFace rank="7" suit="♣" className="left-6 top-3" />
+          <CardFace rank="8" suit="♦" red className="right-6 top-3" />
+        </div>
+      );
+    case "scopa":
+      return (
+        <div className={wrap}>
+          <CardFace rank="7" suit="♦" red className="left-5 top-3 -rotate-6" />
+          <CardFace rank="3" suit="♠" className="left-12 top-4" />
+          <CardFace rank="4" suit="♥" red className="left-[76px] top-3 rotate-6" />
+        </div>
+      );
+    case "pai-gow-poker":
+      return (
+        <div className={wrap}>
+          <CardFace rank="A" suit="♠" className="left-2 top-3" />
+          <CardFace rank="K" suit="♥" red className="left-8 top-2" />
+          <Chip color="#1d1d22" className="right-3 bottom-2" label="25" />
+        </div>
+      );
+    case "let-it-ride":
+      return (
+        <div className={wrap}>
+          <CardBack className="left-4 top-3" />
+          <CardFace rank="Q" suit="♦" red className="left-12 top-2" />
+          <Chip color="#1f8a4c" className="right-2 bottom-1" label="10" />
+        </div>
+      );
+    case "sokoban":
+      return (
+        <div className={cn(wrap, "w-24 h-20 rounded-md bg-[#e7d3a1] border-2 border-[#5c4030]")}>
+          <span className="absolute left-3 top-3 w-6 h-6 bg-[#b45309]" />
+          <span className="absolute right-4 bottom-3 w-5 h-5 rounded-full bg-[#1e3a5f]" />
+          <span className="absolute left-12 top-8 w-4 h-4 border-2 border-[#b45309]" />
+        </div>
+      );
+    case "lights-out":
+      return (
+        <div className={cn(wrap, "w-24 h-24 rounded-md bg-[#0f172a] grid grid-cols-3 gap-1 p-2")}>
+          {Array.from({ length: 9 }, (_, i) => (
+            <span key={i} className={cn("rounded", i % 2 === 0 ? "bg-amber-200" : "bg-slate-700")} />
+          ))}
+        </div>
+      );
+    case "word-hunt":
+      return (
+        <div className={cn(wrap, "w-24 h-24 rounded-md bg-[#1e3a5f] grid grid-cols-2 gap-1 p-2 text-[11px] font-black text-slate-900")}>
+          {["W", "O", "R", "D"].map((letter) => (
+            <span key={letter} className="rounded bg-white flex items-center justify-center">{letter}</span>
+          ))}
         </div>
       );
     default:
